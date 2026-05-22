@@ -1,0 +1,417 @@
+<!DOCTYPE html><html class="light" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Training &amp; Monitoring | Complixa Regulatory Compliance</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 24px;
+        }
+        .compliance-gradient {
+            background: linear-gradient(135deg, #f8f9ff 0%, #e5eeff 100%);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "primary": "#000000",
+                      "on-primary": "#ffffff",
+                      "tertiary-fixed": "#d3e3ff",
+                      "primary-fixed": "#d6e3ff",
+                      "surface-container-highest": "#d3e4fe",
+                      "primary-fixed-dim": "#b8c7e5",
+                      "surface-container-high": "#dce9ff",
+                      "inverse-on-surface": "#eaf1ff",
+                      "outline-variant": "#c5c6ce",
+                      "surface-variant": "#d3e4fe",
+                      "secondary-fixed-dim": "#4ae183",
+                      "on-tertiary-fixed": "#001c39",
+                      "on-tertiary": "#ffffff",
+                      "on-secondary-fixed": "#00210c",
+                      "outline": "#75777e",
+                      "background": "#f8f9ff",
+                      "on-tertiary-fixed-variant": "#2a486e",
+                      "tertiary-container": "#001c39",
+                      "on-error": "#ffffff",
+                      "secondary": "#006d37",
+                      "surface-container-low": "#eff4ff",
+                      "secondary-container": "#6bfe9c",
+                      "surface": "#f8f9ff",
+                      "error-container": "#ffdad6",
+                      "surface-container": "#e5eeff",
+                      "inverse-primary": "#b8c7e5",
+                      "error": "#ba1a1a",
+                      "tertiary": "#000000",
+                      "on-secondary": "#ffffff",
+                      "surface-tint": "#505f79",
+                      "surface-dim": "#cbdbf5",
+                      "surface-container-lowest": "#ffffff",
+                      "primary-container": "#0c1c33",
+                      "on-secondary-container": "#00743a",
+                      "on-secondary-fixed-variant": "#005228",
+                      "on-surface-variant": "#44474d",
+                      "tertiary-fixed-dim": "#abc8f5",
+                      "on-primary-container": "#7684a0",
+                      "inverse-surface": "#213145",
+                      "on-primary-fixed": "#0c1c33",
+                      "secondary-fixed": "#6bfe9c",
+                      "surface-bright": "#f8f9ff",
+                      "on-surface": "#0b1c30",
+                      "on-error-container": "#93000a",
+                      "on-tertiary-container": "#6885af",
+                      "on-background": "#0b1c30",
+                      "on-primary-fixed-variant": "#394760"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "margin-mobile": "16px",
+                      "gutter": "24px",
+                      "container-max": "1280px",
+                      "unit": "8px",
+                      "margin-desktop": "48px"
+              },
+              "fontFamily": {
+                      "label-md": ["Inter"],
+                      "body-md": ["Inter"],
+                      "headline-md": ["Inter"],
+                      "display": ["Inter"],
+                      "headline-lg": ["Inter"],
+                      "headline-lg-mobile": ["Inter"],
+                      "headline-sm": ["Inter"],
+                      "body-lg": ["Inter"],
+                      "body-sm": ["Inter"]
+              },
+              "fontSize": {
+                      "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                      "display": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                      "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "600"}],
+                      "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                      "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}]
+              }
+            },
+          },
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background">
+<!-- TopAppBar -->
+<header class="bg-surface-container-lowest border-b border-outline-variant sticky top-0 z-50">
+<div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
+<div class="flex items-center gap-4">
+<img alt="Complixa Logo" class="h-8 w-auto" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBFRUOwN_pCSdhwWukmvxs4Z9HRjyU8OpOQEmKWrV01g3-bWDdl19OPzJ5VoQ-gWDdPQiEpdS5Kwe0SjfmCokikjAyUuFf83WGHVCvGzBq6z59VhK9IlnHySxNsE2c5lqzAbSALhas5eKW_C4BOKbFHw9cTFnCr-xSVhxtPpc_3Fj-5HiQT8CMgk1IXerNQnAvXexei2Hi8T1_xY3Ly8-XJxukk78dkgs1bTiRhrrLqZBpsWvZciTolA3jr7ZU5JOfbOisJBjhVFg">
+<span class="text-headline-md font-black tracking-tight text-primary">Complixa</span>
+</div>
+<nav class="hidden md:flex items-center gap-8"><a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="#">Services</a><a class="text-primary border-b-2 border-primary pb-1 font-label-md text-label-md" href="#">Training</a><a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="#">Insights</a><a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="#">About</a><a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="#">Contact</a></nav>
+<button class="bg-primary text-on-primary px-6 py-2.5 font-label-md text-label-md rounded hover:bg-opacity-90 transition-all">
+                Request a Consultation
+            </button>
+</div>
+</header>
+<main class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-12">
+<!-- Hero Section -->
+<section class="mb-20">
+<div class="flex flex-col md:flex-row gap-12 items-center">
+<div class="flex-1 space-y-6">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded bg-surface-container-high border border-outline-variant">
+<span class="material-symbols-outlined text-primary text-sm">shield_with_heart</span>
+<span class="text-label-md font-label-md uppercase tracking-widest text-on-surface-variant">Institutional Authority</span>
+</div>
+<h1 class="font-display text-display text-on-background leading-tight">
+                        Global Intelligence. <br><span class="text-primary">Engineering Precision.</span>
+</h1>
+<p class="text-body-lg font-body-lg text-on-surface-variant max-w-xl">
+                        Empower your technical teams with 'Design for Compliance' workshops and real-time regulatory monitoring across 100+ jurisdictions.
+                    </p>
+<div class="flex gap-4">
+<a class="bg-primary text-on-primary px-8 py-4 rounded font-label-md text-label-md hover:bg-opacity-90 transition-all shadow-sm" href="#training-form">
+                            Enroll in Workshops
+                        </a>
+<button class="border border-outline px-8 py-4 rounded font-label-md text-label-md hover:bg-surface-container-low transition-all">
+                            View Dashboard Demo
+                        </button>
+</div>
+</div>
+<div class="flex-1 relative">
+<div class="w-full aspect-video rounded-xl bg-surface-container overflow-hidden border border-outline-variant shadow-lg">
+<img class="w-full h-full object-cover opacity-90" data-alt="A sophisticated data monitoring dashboard displaying real-time global regulatory shifts on a sleek glass interface. The visualization features intricate heat maps and interconnected nodes in deep navy and emerald green tones. The lighting is crisp and professional, emphasizing a high-tech corporate atmosphere focused on precision and security. The overall aesthetic is clean, minimalist, and authoritative." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlq-NXS8jV5aPqY0aH_tTdoovtyX3ZzWGkgO-OKsvWp32DzzTYsSGiXqe1rWorRNuDwxC43RskNRj0x7NBrLo7M-zm195CoyNJypNaw6NuUUYM2GzSNKG2TeS4ET8jrkQW1Aw8WBneAyHMJe_WR9fkv4aedWs3qSuZ87W7B8FHfeCZPNHx-ODdRrTpqk_g0ZjrMH_EggOKBbdvuawfQ7iD9JATJb2rA3KO1RxrTY8ocn0PN4LJH7enB85pK_-xhxqjF5Pz_1x8ync">
+</div>
+<div class="absolute -bottom-6 -left-6 bg-white p-6 border border-outline-variant rounded shadow-xl hidden lg:block">
+<div class="flex items-center gap-4">
+<div class="h-12 w-12 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<div>
+<p class="text-label-md font-label-md text-on-surface-variant">Active Monitoring</p>
+<p class="text-headline-sm font-headline-sm">142 Regulations</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Monitoring Dashboard Section -->
+<section class="mb-24">
+<div class="flex justify-between items-end mb-10">
+<div>
+<h2 class="text-headline-lg font-headline-lg mb-2">Regulatory Trend Analysis</h2>
+<p class="text-body-md font-body-md text-on-surface-variant">Precision tracking of monthly global shifts.</p>
+</div>
+<button class="text-primary font-label-md text-label-md flex items-center gap-1 group">
+                    View Archive <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Trend Card 1 -->
+<div class="bg-surface-container-lowest border border-outline-variant p-8 rounded hover:shadow-lg transition-shadow">
+<div class="flex justify-between items-start mb-6">
+<span class="text-label-md font-label-md bg-secondary-container text-on-secondary-container px-3 py-1 rounded">REACH Update</span>
+<span class="text-on-surface-variant text-label-md font-label-md">OCT 2024</span>
+</div>
+<h3 class="text-headline-sm font-headline-sm mb-3">PFAS Restriction Timelines</h3>
+<p class="text-body-sm font-body-sm text-on-surface-variant mb-6">Critical adjustments to Annex XVII impact consumer electronics manufacturers in EU markets.</p>
+<div class="border-t border-outline-variant pt-6">
+<div class="flex items-center gap-2 text-primary font-label-md text-label-md cursor-pointer">
+<span class="material-symbols-outlined">download</span>
+                            Download Executive Report
+                        </div>
+</div>
+</div>
+<!-- Trend Card 2 -->
+<div class="bg-surface-container-lowest border border-outline-variant p-8 rounded hover:shadow-lg transition-shadow">
+<div class="flex justify-between items-start mb-6">
+<span class="text-label-md font-label-md bg-tertiary-fixed text-on-tertiary-fixed-variant px-3 py-1 rounded">RoHS 3.0</span>
+<span class="text-on-surface-variant text-label-md font-label-md">SEP 2024</span>
+</div>
+<h3 class="text-headline-sm font-headline-sm mb-3">Phthalate Compliance</h3>
+<p class="text-body-sm font-body-sm text-on-surface-variant mb-6">New exemption expirations for high-precision medical instruments. Action required by Q1 2025.</p>
+<div class="border-t border-outline-variant pt-6">
+<div class="flex items-center gap-2 text-primary font-label-md text-label-md cursor-pointer">
+<span class="material-symbols-outlined">download</span>
+                            Download Executive Report
+                        </div>
+</div>
+</div>
+<!-- Trend Card 3 -->
+<div class="bg-surface-container-lowest border border-outline-variant p-8 rounded hover:shadow-lg transition-shadow">
+<div class="flex justify-between items-start mb-6">
+<span class="text-label-md font-label-md bg-primary-fixed text-on-primary-fixed-variant px-3 py-1 rounded">APAC Region</span>
+<span class="text-on-surface-variant text-label-md font-label-md">AUG 2024</span>
+</div>
+<h3 class="text-headline-sm font-headline-sm mb-3">China RoHS Expansion</h3>
+<p class="text-body-sm font-body-sm text-on-surface-variant mb-6">Extended substance scope targeting lithium-ion battery housing and cooling systems.</p>
+<div class="border-t border-outline-variant pt-6">
+<div class="flex items-center gap-2 text-primary font-label-md text-label-md cursor-pointer">
+<span class="material-symbols-outlined">download</span>
+                            Download Executive Report
+                        </div>
+</div>
+</div>
+</div>
+</section>
+<!-- Bento Grid: Training & Real-time Monitoring -->
+<section class="mb-24">
+<div class="bento-grid">
+<!-- Large Training Card -->
+<div class="col-span-12 md:col-span-8 bg-primary-container text-on-primary-container p-12 rounded-xl flex flex-col justify-between border border-primary relative overflow-hidden">
+<div class="z-10 max-w-lg">
+<h3 class="text-headline-lg font-headline-lg text-white mb-4">'Design for Compliance' Workshops</h3>
+<p class="text-body-lg font-body-lg text-on-primary-container mb-8">
+                            Empower your engineering teams with technical deep-dives. We bridge the gap between regulatory requirements and CAD design specifications.
+                        </p>
+<ul class="space-y-4 mb-8">
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary-fixed">verified</span>
+                                Substance substitution strategies for designers.
+                            </li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary-fixed">verified</span>
+                                BOM analysis for complex electromechanical assemblies.
+                            </li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary-fixed">verified</span>
+                                Documentation automation for technical files.
+                            </li>
+</ul>
+</div>
+<div class="absolute right-0 top-0 h-full w-1/3 opacity-20 hidden md:block">
+<img class="h-full w-full object-cover" data-alt="A close-up of high-precision engineering components and schematic drawings on a digital tablet. The scene is lit with cool blue industrial tones, highlighting the technical nature of compliance engineering. Thin, geometric lines and structural details emphasize order and meticulous planning in a modern corporate lab environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQoL8R208innv2nHlw4vBMsaRpIZiv3n39es9OOihatxCAG9ULUkKZRG7bhBA7z9XZDuowyA0zrXxZiBo_x-WoOiSq8Uj-n2m7l8IpVIUzuOH5uMRLvMvvuYxdatBUQHFkFqain1Ups-T_5LMn5LOsiyYHZO4PvRtFf1luck1ZKod7UPZSKNtzfiqa08BDwHYAYfVVQ_lSN9WClVSHYrS1lbSd3xTpIp1_ZRMwxjRhaZNj6V7S1FYp0mPrCYoGbkuDZ86QKtSsrgI">
+</div>
+<button class="z-10 self-start bg-on-primary text-primary px-8 py-3 rounded font-label-md text-label-md hover:bg-surface-container-high transition-all">
+                        Request Workshop Agenda
+                    </button>
+</div>
+<!-- Monitoring Stats Card -->
+<div class="col-span-12 md:col-span-4 bg-white border border-outline-variant p-8 rounded-xl flex flex-col justify-center text-center">
+<div class="mb-6">
+<span class="material-symbols-outlined text-6xl text-primary" style="font-variation-settings: 'FILL' 1;">monitor_heart</span>
+</div>
+<h3 class="text-headline-md font-headline-md mb-2">Real-Time Tracking</h3>
+<p class="text-display text-primary font-black mb-4">100+</p>
+<p class="text-body-md font-body-md text-on-surface-variant">
+                        Global regulations monitored every 15 minutes by our automated compliance engine.
+                    </p>
+</div>
+<!-- Mini Insight Card 1 -->
+<div class="col-span-12 md:col-span-4 bg-surface-container border border-outline-variant p-6 rounded-xl">
+<h4 class="font-label-md text-label-md text-primary mb-2 uppercase tracking-tighter">New Regulation Alert</h4>
+<p class="text-headline-sm font-headline-sm mb-4">India e-Waste (Management) Rules 2024</p>
+<p class="text-body-sm font-body-sm text-on-surface-variant mb-4">Updated collection targets and recycling credits for IT hardware.</p>
+<a class="text-primary font-label-md text-label-md underline" href="#">Read Impact Summary</a>
+</div>
+<!-- Mini Insight Card 2 -->
+<div class="col-span-12 md:col-span-4 bg-surface-container border border-outline-variant p-6 rounded-xl">
+<h4 class="font-label-md text-label-md text-primary mb-2 uppercase tracking-tighter">Policy Forecast</h4>
+<p class="text-headline-sm font-headline-sm mb-4">US TSCA Section 6(h) - PBTs</p>
+<p class="text-body-sm font-body-sm text-on-surface-variant mb-4">Predicting increased enforcement on plasticizers in communication cables.</p>
+<a class="text-primary font-label-md text-label-md underline" href="#">View Forecast Model</a>
+</div>
+<!-- Mini Insight Card 3 -->
+<div class="col-span-12 md:col-span-4 bg-surface-container border border-outline-variant p-6 rounded-xl">
+<h4 class="font-label-md text-label-md text-primary mb-2 uppercase tracking-tighter">Compliance Score</h4>
+<div class="flex items-center gap-4 mt-2">
+<div class="relative h-16 w-16">
+<svg class="h-full w-full" viewBox="0 0 36 36">
+<circle class="stroke-outline-variant" cx="18" cy="18" fill="none" r="16" stroke-width="3"></circle>
+<circle class="stroke-secondary" cx="18" cy="18" fill="none" r="16" stroke-dasharray="85, 100" stroke-linecap="round" stroke-width="3"></circle>
+</svg>
+<span class="absolute inset-0 flex items-center justify-center font-bold text-sm">85%</span>
+</div>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Average client compliance readiness score in 2024.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Request Training Form -->
+<section class="mb-24 bg-surface-container-low rounded-xl border border-outline-variant overflow-hidden" id="training-form">
+<div class="flex flex-col md:flex-row">
+<div class="flex-1 p-12 border-b md:border-b-0 md:border-r border-outline-variant">
+<h2 class="text-headline-lg font-headline-lg mb-6">Request Technical Training</h2>
+<p class="text-body-md font-body-md text-on-surface-variant mb-10">
+                        Schedule a custom 'Design for Compliance' session tailored to your product portfolio and target markets.
+                    </p>
+<form class="space-y-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="text-label-md font-label-md text-on-surface">Full Name</label>
+<input class="w-full bg-white border border-outline-variant rounded p-3 focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all" placeholder="John Doe" type="text">
+</div>
+<div class="space-y-2">
+<label class="text-label-md font-label-md text-on-surface">Work Email</label>
+<input class="w-full bg-white border border-outline-variant rounded p-3 focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all" placeholder="john@company.com" type="email">
+</div>
+</div>
+<div class="space-y-2">
+<label class="text-label-md font-label-md text-on-surface">Training Type</label>
+<select class="w-full bg-white border border-outline-variant rounded p-3 focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all">
+<option>Engineering Team: Design for REACH/RoHS</option>
+<option>Executive Overview: Global Market Entry</option>
+<option>Supply Chain: Compliance Data Management</option>
+<option>Custom Consultation</option>
+</select>
+</div>
+<div class="space-y-2">
+<label class="text-label-md font-label-md text-on-surface">Message / Specific Regulatory Interest</label>
+<textarea class="w-full bg-white border border-outline-variant rounded p-3 focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all" placeholder="Briefly describe your products and specific compliance challenges..." rows="4"></textarea>
+</div>
+<button class="w-full bg-primary text-on-primary py-4 rounded font-label-md text-label-md hover:bg-opacity-90 transition-all shadow-md" type="submit">
+                            Submit Request
+                        </button>
+</form>
+</div>
+<div class="md:w-1/3 bg-primary-container p-12 text-on-primary-container flex flex-col justify-center">
+<div class="space-y-8">
+<div>
+<span class="material-symbols-outlined text-4xl text-secondary-fixed mb-4">groups</span>
+<h4 class="text-headline-sm font-headline-sm text-white">Expert Led</h4>
+<p class="text-body-sm font-body-sm">All sessions led by regulatory consultants with 15+ years experience.</p>
+</div>
+<div>
+<span class="material-symbols-outlined text-4xl text-secondary-fixed mb-4">school</span>
+<h4 class="text-headline-sm font-headline-sm text-white">Certification</h4>
+<p class="text-body-sm font-body-sm">Participants receive official Complixa training certificates.</p>
+</div>
+<div>
+<span class="material-symbols-outlined text-4xl text-secondary-fixed mb-4">history_edu</span>
+<h4 class="text-headline-sm font-headline-sm text-white">Interactive Case Studies</h4>
+<p class="text-body-sm font-body-sm">Learn through real-world teardowns of non-compliant products.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container border-t border-outline-variant">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-mobile md:px-margin-desktop py-12 max-w-container-max mx-auto">
+<div class="col-span-1 md:col-span-1">
+<div class="flex items-center gap-2 mb-4">
+<img alt="Complixa Logo" class="h-6 w-auto grayscale brightness-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBFRUOwN_pCSdhwWukmvxs4Z9HRjyU8OpOQEmKWrV01g3-bWDdl19OPzJ5VoQ-gWDdPQiEpdS5Kwe0SjfmCokikjAyUuFf83WGHVCvGzBq6z59VhK9IlnHySxNsE2c5lqzAbSALhas5eKW_C4BOKbFHw9cTFnCr-xSVhxtPpc_3Fj-5HiQT8CMgk1IXerNQnAvXexei2Hi8T1_xY3Ly8-XJxukk78dkgs1bTiRhrrLqZBpsWvZciTolA3jr7ZU5JOfbOisJBjhVFg">
+<span class="text-headline-sm font-bold text-primary">Complixa</span>
+</div>
+<p class="text-body-sm font-body-sm text-on-surface-variant">
+                    Providing precision regulatory guidance for global trade since 2008.
+                </p>
+</div>
+<div class="space-y-4"><h5 class="text-label-md font-label-md text-primary uppercase">Company</h5><ul class="space-y-2"><li class=""><a class="text-on-surface-variant hover:text-primary transition-colors underline text-label-md font-label-md" href="#">REACH Compliance</a></li><li class=""><a class="text-on-surface-variant hover:text-primary transition-colors underline text-label-md font-label-md" href="#">RoHS Training</a></li><li class=""><a class="text-on-surface-variant hover:text-primary transition-colors underline text-label-md font-label-md" href="#">Global Access</a></li><li class=""><a class="text-on-surface-variant hover:text-primary transition-colors underline text-label-md font-label-md" href="#">About</a></li><li class=""><a class="text-on-surface-variant hover:text-primary transition-colors underline text-label-md font-label-md" href="#">Contact</a></li></ul></div>
+<div class="space-y-4">
+<h5 class="text-label-md font-label-md text-primary uppercase">Support</h5>
+<ul class="space-y-2">
+<li class=""><a class="text-on-surface-variant hover:text-primary transition-colors underline text-label-md font-label-md" href="#">Service Status</a></li>
+<li class=""><a class="text-on-surface-variant hover:text-primary transition-colors underline text-label-md font-label-md" href="#">Privacy Policy</a></li>
+<li class=""><a class="text-on-surface-variant hover:text-primary transition-colors underline text-label-md font-label-md" href="#">Terms of Service</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<h5 class="text-label-md font-label-md text-primary uppercase">Stay Informed</h5>
+<div class="flex gap-2">
+<input class="bg-white border border-outline-variant rounded p-2 text-sm w-full outline-none focus:ring-1 focus:ring-primary" placeholder="Email Address" type="email">
+<button class="bg-primary text-white p-2 rounded">
+<span class="material-symbols-outlined text-sm">send</span>
+</button>
+</div>
+<p class="text-[10px] text-on-surface-variant uppercase tracking-widest">Newsletter for monthly regulatory trends</p>
+</div>
+</div>
+<div class="border-t border-outline-variant py-6 text-center">
+<p class="text-body-sm font-body-sm text-on-surface-variant">© 2024 Complixa Regulatory Compliance. Precision in Global Trade.</p>
+</div>
+</footer>
+<script>
+        // Simple micro-interaction for trend cards
+        document.querySelectorAll('.trend-card').forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                card.style.transform = 'translateY(-4px)';
+            });
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = 'translateY(0)';
+            });
+        });
+    </script>
+
+
+</body></html>

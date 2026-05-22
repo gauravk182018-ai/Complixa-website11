@@ -1,0 +1,295 @@
+<!DOCTYPE html><html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Complixa | Regulatory Compliance Services</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary": "#000000",
+                        "on-primary": "#ffffff",
+                        "tertiary-fixed": "#d3e3ff",
+                        "primary-fixed": "#d6e3ff",
+                        "surface-container-highest": "#d3e4fe",
+                        "primary-fixed-dim": "#b8c7e5",
+                        "surface-container-high": "#dce9ff",
+                        "inverse-on-surface": "#eaf1ff",
+                        "outline-variant": "#c5c6ce",
+                        "surface-variant": "#d3e4fe",
+                        "secondary-fixed-dim": "#4ae183",
+                        "on-tertiary-fixed": "#001c39",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-fixed": "#00210c",
+                        "outline": "#75777e",
+                        "background": "#f8f9ff",
+                        "on-tertiary-fixed-variant": "#2a486e",
+                        "tertiary-container": "#001c39",
+                        "on-error": "#ffffff",
+                        "secondary": "#006d37",
+                        "surface-container-low": "#eff4ff",
+                        "secondary-container": "#6bfe9c",
+                        "surface": "#f8f9ff",
+                        "error-container": "#ffdad6",
+                        "surface-container": "#e5eeff",
+                        "inverse-primary": "#b8c7e5",
+                        "error": "#ba1a1a",
+                        "tertiary": "#000000",
+                        "on-secondary": "#ffffff",
+                        "surface-tint": "#505f79",
+                        "surface-dim": "#cbdbf5",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-container": "#0c1c33",
+                        "on-secondary-container": "#00743a",
+                        "on-secondary-fixed-variant": "#005228",
+                        "on-surface-variant": "#44474d",
+                        "tertiary-fixed-dim": "#abc8f5",
+                        "on-primary-container": "#7684a0",
+                        "inverse-surface": "#213145",
+                        "on-primary-fixed": "#0c1c33",
+                        "secondary-fixed": "#6bfe9c",
+                        "surface-bright": "#f8f9ff",
+                        "on-surface": "#0b1c30",
+                        "on-error-container": "#93000a",
+                        "on-tertiary-container": "#6885af",
+                        "on-background": "#0b1c30",
+                        "on-primary-fixed-variant": "#394760"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "margin-mobile": "16px",
+                        "gutter": "24px",
+                        "container-max": "1280px",
+                        "unit": "8px",
+                        "margin-desktop": "48px"
+                    },
+                    "fontFamily": {
+                        "label-md": ["Inter"],
+                        "body-md": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "display": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "headline-lg-mobile": ["Inter"],
+                        "headline-sm": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "body-sm": ["Inter"]
+                    },
+                    "fontSize": {
+                        "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "display": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "600"}],
+                        "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 24px;
+        }
+        .compliance-card {
+            border: 1px solid #E2E8F0;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .compliance-card:hover {
+            box-shadow: 0 4px 20px rgba(11, 27, 50, 0.08);
+            border-color: #0c1c33;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md">
+<!-- TopAppBar -->
+<header class="bg-surface-container-lowest sticky top-0 z-50 border-b border-outline-variant">
+<div class="flex justify-between items-center w-full px-margin-desktop py-4 max-w-container-max mx-auto">
+<div class="flex items-center gap-8">
+<img alt="Complixa Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBFRUOwN_pCSdhwWukmvxs4Z9HRjyU8OpOQEmKWrV01g3-bWDdl19OPzJ5VoQ-gWDdPQiEpdS5Kwe0SjfmCokikjAyUuFf83WGHVCvGzBq6z59VhK9IlnHySxNsE2c5lqzAbSALhas5eKW_C4BOKbFHw9cTFnCr-xSVhxtPpc_3Fj-5HiQT8CMgk1IXerNQnAvXexei2Hi8T1_xY3Ly8-XJxukk78dkgs1bTiRhrrLqZBpsWvZciTolA3jr7ZU5JOfbOisJBjhVFg">
+<nav class="hidden md:flex items-center gap-6"><a class="text-primary border-b-2 border-primary pb-1 font-label-md text-label-md" href="#">Services</a><a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="#">Training</a><a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="#">Insights</a><a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="#">About</a><a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="#">Contact</a></nav>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2 rounded font-label-md text-label-md hover:bg-opacity-90 transition-all uppercase tracking-wider">
+                Request a Consultation
+            </button>
+</div>
+</header>
+<main class="max-w-container-max mx-auto px-margin-desktop py-16">
+<!-- Hero Section -->
+<section class="mb-20">
+<div class="flex flex-col md:flex-row gap-12 items-center">
+<div class="md:w-1/2">
+<span class="text-secondary font-label-md text-label-md tracking-widest uppercase mb-4 block">Institutional Authority</span>
+<h1 class="font-display text-display text-primary mb-6">Expert Regulatory Services</h1>
+<p class="text-body-lg text-on-surface-variant mb-8 max-w-xl">
+                        Complixa provides manufacturers and importers with the technical data architecture and strategic foresight required to navigate high-stakes regulatory landscapes.
+                    </p>
+<div class="flex gap-4">
+<div class="flex items-center gap-2 px-4 py-2 bg-surface-container-high rounded text-primary">
+<span class="material-symbols-outlined" data-icon="shield_with_heart" style="font-variation-settings: 'FILL' 1;">shield_with_heart</span>
+<span class="font-label-md text-label-md">Verified 2024 Frameworks</span>
+</div>
+</div>
+</div>
+<div class="md:w-1/2 w-full h-[400px] rounded-lg overflow-hidden relative border border-outline-variant">
+<img class="w-full h-full object-cover" data-alt="A professional, high-end cleanroom manufacturing facility for semiconductors. The environment is surgical and high-tech, featuring workers in white protective suits operating advanced robotics under cool blue and crisp white LED lighting. The style is industrial and authoritative, emphasizing mathematical precision and modern corporate security in a light-mode aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBtYxA7NkJegydFZeibtm6luc_Oo0PKBSql3NoKhsJH9EdCdclfMYrOVYECLJ_2uRF4Kq0qjPs2R18mtg7y-1a4mrdViDDw2ncBGYFwB-nRXh4l7meF5MEhYx5LlisU8LePc3GUyhGnxDrPN6K2b7QdEZzIDKMeTRDqwH0VlWoSBHbiNNUQlBlT6l9wq1ci-qFEgX9Nb_6HG-i77F5uJXyS1dq-LjrssbhsbrM9Zsq8zt6GUc6Q1yrwtC5_P-9NuacF9J9SFJ7P_Xs">
+<div class="absolute inset-0 bg-gradient-to-t from-primary/20 to-transparent"></div>
+</div>
+</div>
+</section>
+<!-- Services Bento Grid -->
+<div class="bento-grid">
+<!-- REACH & RoHS -->
+<div class="col-span-12 lg:col-span-8 compliance-card bg-surface-container-lowest p-8 rounded-lg relative overflow-hidden">
+<div class="relative z-10">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-primary bg-surface-container p-2 rounded" data-icon="fact_check">fact_check</span>
+<h2 class="font-headline-lg text-headline-lg text-primary">EU REACH &amp; RoHS</h2>
+</div>
+<div class="grid md:grid-cols-2 gap-8">
+<div>
+<h3 class="font-headline-sm text-headline-sm mb-4 text-primary">Technical Strategy &amp; Submission Management</h3>
+<ul class="space-y-3">
+<li class="flex items-start gap-2 text-body-md text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary text-sm mt-1" data-icon="check_circle">check_circle</span>
+<span class="">Full Material Disclosure (FMD) reporting across complex assemblies.</span>
+</li>
+<li class="flex items-start gap-2 text-body-md text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary text-sm mt-1" data-icon="check_circle">check_circle</span>
+<span class="">Professional management of SCIP database submissions for SVHC compliance.</span>
+</li>
+<li class="flex items-start gap-2 text-body-md text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary text-sm mt-1" data-icon="check_circle">check_circle</span>
+<span class="">100% supply chain visibility via verified manufacturer certificates.</span>
+</li>
+</ul>
+</div>
+<div class="bg-surface p-6 rounded border border-outline-variant">
+<p class="font-label-md text-label-md text-primary mb-2 uppercase opacity-60">Regulation Brief</p>
+<p class="text-body-sm text-on-surface-variant italic">
+                                REACH (Registration, Evaluation, Authorisation and Restriction of Chemicals) and RoHS (Restriction of Hazardous Substances) govern the chemical safety of almost all hardware and electronics imported into the European Economic Area. Non-compliance risks immediate market withdrawal and heavy penalties.
+                            </p>
+</div>
+</div>
+</div>
+<div class="absolute bottom-0 right-0 opacity-5 -mb-8 -mr-8">
+<span class="material-symbols-outlined text-[200px]" data-icon="verified_user">verified_user</span>
+</div>
+</div>
+<!-- PFAS Strategy -->
+<div class="col-span-12 lg:col-span-4 compliance-card bg-primary-container p-8 rounded-lg text-white">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-secondary-fixed p-2 bg-white/10 rounded" data-icon="science">science</span>
+<h2 class="font-headline-sm text-headline-sm">PFAS Strategy</h2>
+</div>
+<p class="text-body-md mb-6 text-on-primary-container">
+                    Mitigating the risk of "Forever Chemicals" through deep-tier identification in specialized coatings and gaskets.
+                </p>
+<div class="space-y-4">
+<div class="p-4 bg-white/5 rounded border border-white/10">
+<p class="font-label-md text-label-md text-secondary-fixed mb-1 uppercase">Phase-Out Planning</p>
+<p class="text-body-sm text-on-primary-container">Strategic replacement of fluoropolymers in industrial gaskets without sacrificing performance.</p>
+</div>
+<div class="p-4 bg-white/5 rounded border border-white/10">
+<p class="font-label-md text-label-md text-secondary-fixed mb-1 uppercase">Analytical Testing</p>
+<p class="text-body-sm text-on-primary-container">Third-party lab coordination for quantitative analysis of critical components.</p>
+</div>
+</div>
+</div>
+<!-- Supply Chain Resilience (Center Wide) -->
+<div class="col-span-12 md:col-span-5 compliance-card bg-surface-container-high p-8 rounded-lg">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-primary bg-white p-2 rounded" data-icon="hub">hub</span>
+<h2 class="font-headline-sm text-headline-sm text-primary">Supply Chain Resilience</h2>
+</div>
+<div class="space-y-6">
+<div>
+<h4 class="font-label-md text-label-md text-primary uppercase mb-2">BOM Scrubbing</h4>
+<p class="text-body-sm text-on-surface-variant">Automated validation of Bill of Materials against global restricted substance lists, linked directly to component life-cycle data.</p>
+</div>
+<div class="border-t border-outline-variant pt-4">
+<h4 class="font-label-md text-label-md text-primary uppercase mb-2">Obsolescence Management</h4>
+<p class="text-body-sm text-on-surface-variant">Identifying regulatory-driven end-of-life (EOL) components before they impact production stability.</p>
+</div>
+</div>
+</div>
+<!-- Digital Product Passport -->
+<div class="col-span-12 md:col-span-7 compliance-card bg-surface-container-lowest p-8 rounded-lg overflow-hidden flex flex-col md:flex-row gap-8">
+<div class="flex-1">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-primary bg-surface-container p-2 rounded" data-icon="qr_code_2">qr_code_2</span>
+<h2 class="font-headline-sm text-headline-sm text-primary">Consultative Deployment: Digital Product Passport</h2>
+</div>
+<p class="text-body-md text-on-surface-variant mb-6">We provide expert data readiness audits and strategic architecture for the circular economy. Our consultants integrate QR and NFC solutions to ensure full transparency for auditors and end-users.</p>
+<div class="flex gap-4"><span class="px-3 py-1 bg-surface-container text-primary text-label-md font-label-md rounded">Data Readiness Audits</span><span class="px-3 py-1 bg-surface-container text-primary text-label-md font-label-md rounded">Consultative Deployment</span></div>
+</div>
+<div class="w-full md:w-48 h-48 bg-surface-container rounded-lg flex items-center justify-center border border-outline-variant overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A clean, minimalist 3D rendering of a futuristic product tag with an embedded microchip and a QR code. The tag sits on a brushed aluminum surface. Soft shadows and high-key studio lighting emphasize a tech-driven, secure, and transparent manufacturing aesthetic. Colors are restricted to silver, deep navy, and white." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDrxAzy-MPR_FfHPFT49tVMxW5AAqmAXYvdREPVMKhw1ARrPmNeCh8Cn6C2NIqLskZL5nI6CUG08dKzsNlhSd7d0t-c5Rz22tjLp1_yhamddQuE__vyuaF6r1OlN5TR5g29oMlYh5ApvxT7EkkqEwdZUihPnhgNXVLJUDwGUxClLE_DPJarnnvWX12_bxT-nK0KF_ZwGqTdQagBDqQ5xXFZIluobUVU5K8_szz7SbzvEynxYqD4Mgs5vK8-rNGMFnuYPc8IOymQ1Hs">
+</div>
+</div>
+</div>
+<!-- Technical Briefs Section -->
+<section class="mt-24 border-t border-outline-variant pt-16">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-12 text-center">Expert Consulting Whitepapers</h2>
+<div class="grid md:grid-cols-3 gap-gutter">
+<div class="p-6 bg-surface-container-low rounded-lg border border-outline-variant hover:bg-surface-container transition-all">
+<h3 class="font-headline-sm text-headline-sm mb-3">REACH Annex XVII</h3>
+<p class="text-body-sm text-on-surface-variant mb-4">Available to our consulting clients: A detailed technical briefing on the restriction of hazardous substances and specific concentration limits (SCL).</p>
+<a class="text-primary font-label-md text-label-md flex items-center gap-1 hover:underline" href="#">
+                        Download PDF <span class="material-symbols-outlined text-sm" data-icon="download">download</span>
+</a>
+</div>
+<div class="p-6 bg-surface-container-low rounded-lg border border-outline-variant hover:bg-surface-container transition-all">
+<h3 class="font-headline-sm text-headline-sm mb-3">PFAS Restriction Proposals</h3>
+<p class="text-body-sm text-on-surface-variant mb-4">Available to our consulting clients: A detailed technical briefing on the restriction of hazardous substances and specific concentration limits (SCL).</p>
+<a class="text-primary font-label-md text-label-md flex items-center gap-1 hover:underline" href="#">
+                        Download PDF <span class="material-symbols-outlined text-sm" data-icon="download">download</span>
+</a>
+</div>
+<div class="p-6 bg-surface-container-low rounded-lg border border-outline-variant hover:bg-surface-container transition-all">
+<h3 class="font-headline-sm text-headline-sm mb-3">ESPR Data Standards</h3>
+<p class="text-body-sm text-on-surface-variant mb-4">Available to our consulting clients: A detailed technical briefing on the restriction of hazardous substances and specific concentration limits (SCL).</p>
+<a class="text-primary font-label-md text-label-md flex items-center gap-1 hover:underline" href="#">
+                        Download PDF <span class="material-symbols-outlined text-sm" data-icon="download">download</span>
+</a>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container border-t border-outline-variant">
+<div class="grid grid-cols-1 md:grid-cols-6 gap-gutter px-margin-desktop py-12 max-w-container-max mx-auto"><div class="flex flex-col gap-4 col-span-1 md:col-span-2"><p class="text-headline-sm font-headline-sm font-bold text-primary">Complixa</p><p class="text-body-sm font-body-sm text-on-surface-variant"> 2024 Complixa Regulatory Compliance. Precision in Global Trade.</p></div><div class="flex flex-col gap-3"><p class="font-label-md text-label-md text-primary uppercase">Services</p><a class="text-on-surface-variant hover:text-primary transition-colors underline font-label-md text-label-md" href="#">EU REACH &amp; RoHS</a><a class="text-on-surface-variant hover:text-primary transition-colors underline font-label-md text-label-md" href="#">PFAS Strategy</a><a class="text-on-surface-variant hover:text-primary transition-colors underline font-label-md text-label-md" href="#">Digital Product Passport</a><a class="text-on-surface-variant hover:text-primary transition-colors underline font-label-md text-label-md" href="#">Global EPR</a></div><div class="flex flex-col gap-3"><p class="font-label-md text-label-md text-primary uppercase">Training</p><a class="text-on-surface-variant hover:text-primary transition-colors underline font-label-md text-label-md" href="#">REACH Compliance</a><a class="text-on-surface-variant hover:text-primary transition-colors underline font-label-md text-label-md" href="#">RoHS Training</a><a class="text-on-surface-variant hover:text-primary transition-colors underline font-label-md text-label-md" href="#">PFAS Strategy</a></div><div class="flex flex-col gap-3"><p class="font-label-md text-label-md text-primary uppercase">Company</p><a class="text-on-surface-variant hover:text-primary transition-colors underline font-label-md text-label-md" href="#">Insights</a><a class="text-on-surface-variant hover:text-primary transition-colors underline font-label-md text-label-md" href="#">About</a><a class="text-on-surface-variant hover:text-primary transition-colors underline font-label-md text-label-md" href="#">Contact</a></div><div class="flex flex-col gap-3"><p class="font-label-md text-label-md text-primary uppercase">Legal</p><a class="text-on-surface-variant hover:text-primary transition-colors underline font-label-md text-label-md" href="#">Privacy Policy</a><a class="text-on-surface-variant hover:text-primary transition-colors underline font-label-md text-label-md" href="#">Terms of Service</a><div class="flex items-center gap-2 mt-2"><span class="w-2 h-2 rounded-full bg-secondary"></span><span class="text-body-sm text-on-surface-variant">Systems Live</span></div></div></div>
+</footer>
+<!-- Interactive Logic -->
+<script>
+        document.querySelectorAll('.compliance-card').forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                card.style.transform = 'translateY(-4px)';
+            });
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = 'translateY(0)';
+            });
+        });
+    </script>
+
+
+</body></html>

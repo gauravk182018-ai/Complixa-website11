@@ -1,0 +1,492 @@
+<!DOCTYPE html><html class="light" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>EU RoHS Directive: Technical Strategy &amp; Compliance | Complixa</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .compliance-grid-pattern {
+            background-image: radial-gradient(circle, #cbd5e1 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-variant": "#d3e4fe",
+                        "on-primary": "#ffffff",
+                        "on-primary-fixed": "#0c1c33",
+                        "error-container": "#ffdad6",
+                        "tertiary-container": "#001c39",
+                        "surface-container-low": "#eff4ff",
+                        "on-secondary-fixed": "#00210c",
+                        "on-tertiary": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "primary": "#000000",
+                        "tertiary-fixed-dim": "#abc8f5",
+                        "on-surface-variant": "#44474d",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-fixed": "#6bfe9c",
+                        "inverse-on-surface": "#eaf1ff",
+                        "surface-container-high": "#dce9ff",
+                        "error": "#ba1a1a",
+                        "surface": "#f8f9ff",
+                        "surface-tint": "#505f79",
+                        "on-tertiary-container": "#6885af",
+                        "tertiary-fixed": "#d3e3ff",
+                        "outline": "#75777e",
+                        "on-primary-fixed-variant": "#394760",
+                        "inverse-primary": "#b8c7e5",
+                        "on-secondary-fixed-variant": "#005228",
+                        "inverse-surface": "#213145",
+                        "on-tertiary-fixed-variant": "#2a486e",
+                        "on-secondary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "primary-fixed-dim": "#b8c7e5",
+                        "on-surface": "#0b1c30",
+                        "background": "#f8f9ff",
+                        "tertiary": "#000000",
+                        "on-background": "#0b1c30",
+                        "outline-variant": "#c5c6ce",
+                        "on-primary-container": "#7684a0",
+                        "surface-container": "#e5eeff",
+                        "surface-bright": "#f8f9ff",
+                        "secondary-container": "#6bfe9c",
+                        "surface-dim": "#cbdbf5",
+                        "secondary-fixed-dim": "#4ae183",
+                        "on-tertiary-fixed": "#001c39",
+                        "secondary": "#006d37",
+                        "primary-container": "#0c1c33",
+                        "on-secondary-container": "#00743a",
+                        "primary-fixed": "#d6e3ff",
+                        "surface-container-highest": "#d3e4fe"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "unit": "8px",
+                        "margin-mobile": "16px",
+                        "container-max": "1280px",
+                        "gutter": "24px",
+                        "margin-desktop": "48px"
+                    },
+                    "fontFamily": {
+                        "headline-lg-mobile": ["Inter"],
+                        "label-md": ["Inter"],
+                        "headline-sm": ["Inter"],
+                        "body-sm": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "display": ["Inter"],
+                        "body-md": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "body-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "600"}],
+                        "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                        "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "display": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background text-on-surface font-body-md overflow-x-hidden">
+<!-- TopNavBar -->
+<nav class="sticky top-0 z-50 flex justify-between items-center w-full px-margin-desktop max-w-container-max mx-auto bg-surface-container-lowest dark:bg-primary-container border-b border-outline-variant dark:border-outline py-4">
+<div class="flex items-center gap-8">
+<span class="text-headline-md font-headline-md font-bold text-primary dark:text-primary-fixed">Complixa</span>
+<div class="hidden md:flex items-center gap-6">
+<a class="text-primary dark:text-primary-fixed border-b-2 border-secondary font-bold pb-1 hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Services</a>
+<a class="text-on-surface-variant dark:text-surface-variant font-label-md text-label-md hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Training</a>
+<a class="text-on-surface-variant dark:text-surface-variant font-label-md text-label-md hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Insights</a>
+<a class="text-on-surface-variant dark:text-surface-variant font-label-md text-label-md hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Compliance Check</a>
+<a class="text-on-surface-variant dark:text-surface-variant font-label-md text-label-md hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">About</a>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="hidden lg:flex items-center bg-surface-container rounded px-3 py-1 border border-outline-variant">
+<span class="material-symbols-outlined text-on-surface-variant" style="font-size: 18px;">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-body-sm w-48" placeholder="Search directives..." type="text">
+</div>
+<button class="bg-primary text-on-primary px-6 py-2 font-label-md text-label-md uppercase tracking-wider rounded-lg hover:opacity-80 transition-opacity">Get Advisory</button>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<header class="relative bg-primary-container text-on-primary overflow-hidden border-b border-outline py-20 lg:py-32">
+<div class="absolute inset-0 opacity-20 compliance-grid-pattern"></div>
+<div class="max-w-container-max mx-auto px-margin-desktop relative z-10 grid lg:grid-cols-2 gap-12 items-center">
+<div class="space-y-6">
+<div class="inline-flex items-center gap-2 bg-secondary/10 border border-secondary text-secondary px-3 py-1 rounded-full">
+<span class="material-symbols-outlined text-[16px]">verified</span>
+<span class="text-label-md font-label-md">Directive 2011/65/EU Expert Support</span>
+</div>
+<h1 class="font-display text-display text-white leading-tight">EU RoHS Directive: <br><span class="text-secondary-fixed">Technical Strategy &amp; Compliance</span></h1>
+<p class="font-body-lg text-body-lg text-on-primary-container max-w-xl">
+                        Expert technical file compilation, substance analysis, and proactive exemption management for global electromechanical manufacturers navigating the 2011/65/EU framework.
+                    </p>
+<div class="flex flex-wrap gap-4 pt-4">
+<button class="bg-secondary text-on-secondary px-8 py-4 rounded font-headline-sm text-headline-sm flex items-center gap-3 hover:bg-on-secondary-container transition-all">
+                            Consult with an Expert
+                            <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+<button class="border border-outline text-white px-8 py-4 rounded font-headline-sm text-headline-sm hover:bg-white/5 transition-all">
+                            View Compliance Framework
+                        </button>
+</div>
+</div>
+<div class="hidden lg:block relative">
+<div class="absolute -inset-4 bg-secondary/20 blur-3xl rounded-full"></div>
+<img alt="Electronics Lab" class="rounded-xl border border-outline shadow-2xl relative z-10 w-full h-[500px] object-cover" data-alt="A professional, high-tech laboratory environment showing a close-up of a circuit board being examined under a digital microscope. The lighting is crisp and cool, featuring deep navy and emerald green accents consistent with the Complixa brand. The composition is clean, organized, and technical, evoking a sense of scientific precision and regulatory security." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBwY0AcY352DCmXe6PmTJrGMVZjRsGX4HizbXfQXUmCR2EhbIpbPkjjQMm5hnGla2OKD6CEF0x3SIc07ozjvu0iRQHKi7sx0LBRLSQaUCZKLQgEqYdPte61EDwgNpJ6pt8vjd08NXDK6K686sHH5wp9Jp5K6HnA8yS4y23JQTeHYUo4FlJI-mlg6sAPPm-GP3UPBciRrjKZLX-gcwx3c8qANArECvLFlWHt5GEcYPN19oFXNmbyTnBZmUgVkPd2tZLcAiu-JTHfrgc">
+</div>
+</div>
+</header>
+<!-- Directive Overview & Context -->
+<section class="py-24 bg-surface">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="grid lg:grid-cols-3 gap-12">
+<div class="lg:col-span-2 space-y-6">
+<h2 class="font-headline-lg text-headline-lg text-primary">The RoHS Landscape</h2>
+<div class="h-1 w-20 bg-secondary"></div>
+<p class="text-body-lg text-on-surface-variant leading-relaxed">
+                            The **Restriction of Hazardous Substances (RoHS) Directive** (2011/65/EU) limits the use of specific hazardous materials in the manufacture of various types of electronic and electrical equipment (EEE). Its primary purpose is to protect human health and the environment through the restricted use of chemicals that are difficult to recycle or dispose of safely.
+                        </p>
+<p class="text-body-lg text-on-surface-variant leading-relaxed">
+                            Compliance is not merely a testing exercise; it requires a robust technical strategy that includes supply chain due diligence, technical file management, and strict adherence to the **EN IEC 63000** standard.
+                        </p>
+</div>
+<div class="bg-white p-8 border border-outline-variant shadow-sm rounded-lg flex flex-col justify-center">
+<div class="mb-6">
+<span class="material-symbols-outlined text-secondary text-[48px]" data-weight="fill">security</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm mb-2">Our Shield Mandate</h3>
+<p class="text-body-sm text-on-surface-variant">Complixa acts as your regulatory shield, ensuring every technical dossier is defensible before market surveillance authorities.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Restricted Substances Table -->
+<section class="py-24 bg-white border-y border-outline-variant">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="mb-12 text-center">
+<h2 class="font-headline-lg text-headline-lg mb-4">Restricted Substances &amp; Threshold Limits</h2>
+<p class="text-body-md text-on-surface-variant">RoHS 2 and the Annex II amendment (RoHS 3) identify 10 key restricted substances.</p>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse">
+<thead>
+<tr class="bg-primary-container text-on-primary">
+<th class="text-left p-4 font-label-md text-label-md uppercase border-r border-white/10">Substance Name</th>
+<th class="text-left p-4 font-label-md text-label-md uppercase border-r border-white/10">CAS Number</th>
+<th class="text-left p-4 font-label-md text-label-md uppercase">Maximum Threshold (by weight)</th>
+</tr>
+</thead>
+<tbody class="text-on-surface">
+<tr class="border-b border-outline-variant hover:bg-surface-container-low transition-colors">
+<td class="p-4 font-bold border-r border-outline-variant">Lead (Pb)</td>
+<td class="p-4 text-on-surface-variant border-r border-outline-variant">7439-92-1</td>
+<td class="p-4"><span class="bg-surface-container-high px-2 py-1 rounded text-label-md">0.1% (1000 ppm)</span></td>
+</tr>
+<tr class="border-b border-outline-variant bg-surface/30 hover:bg-surface-container-low transition-colors">
+<td class="p-4 font-bold border-r border-outline-variant">Mercury (Hg)</td>
+<td class="p-4 text-on-surface-variant border-r border-outline-variant">7439-97-6</td>
+<td class="p-4"><span class="bg-surface-container-high px-2 py-1 rounded text-label-md">0.1% (1000 ppm)</span></td>
+</tr>
+<tr class="border-b border-outline-variant hover:bg-surface-container-low transition-colors">
+<td class="p-4 font-bold border-r border-outline-variant">Cadmium (Cd)</td>
+<td class="p-4 text-on-surface-variant border-r border-outline-variant">7440-43-9</td>
+<td class="p-4"><span class="bg-secondary-container text-on-secondary-container px-2 py-1 rounded text-label-md font-bold">0.01% (100 ppm)</span></td>
+</tr>
+<tr class="border-b border-outline-variant bg-surface/30 hover:bg-surface-container-low transition-colors">
+<td class="p-4 font-bold border-r border-outline-variant">Hexavalent Chromium (Cr VI)</td>
+<td class="p-4 text-on-surface-variant border-r border-outline-variant">18540-29-9</td>
+<td class="p-4"><span class="bg-surface-container-high px-2 py-1 rounded text-label-md">0.1% (1000 ppm)</span></td>
+</tr>
+<tr class="border-b border-outline-variant hover:bg-surface-container-low transition-colors">
+<td class="p-4 font-bold border-r border-outline-variant">Polybrominated Biphenyls (PBB)</td>
+<td class="p-4 text-on-surface-variant border-r border-outline-variant">Varies</td>
+<td class="p-4"><span class="bg-surface-container-high px-2 py-1 rounded text-label-md">0.1% (1000 ppm)</span></td>
+</tr>
+<tr class="border-b border-outline-variant bg-surface/30 hover:bg-surface-container-low transition-colors">
+<td class="p-4 font-bold border-r border-outline-variant">Polybrominated Diphenyl Ethers (PBDE)</td>
+<td class="p-4 text-on-surface-variant border-r border-outline-variant">Varies</td>
+<td class="p-4"><span class="bg-surface-container-high px-2 py-1 rounded text-label-md">0.1% (1000 ppm)</span></td>
+</tr>
+<!-- RoHS 3 Phthalates -->
+<tr class="border-b border-outline-variant hover:bg-surface-container-low transition-colors">
+<td class="p-4 font-bold border-r border-outline-variant">Bis(2-ethylhexyl) Phthalate (DEHP)</td>
+<td class="p-4 text-on-surface-variant border-r border-outline-variant">117-81-7</td>
+<td class="p-4"><span class="bg-surface-container-high px-2 py-1 rounded text-label-md">0.1% (1000 ppm)</span></td>
+</tr>
+<tr class="border-b border-outline-variant bg-surface/30 hover:bg-surface-container-low transition-colors">
+<td class="p-4 font-bold border-r border-outline-variant">Butyl Benzyl Phthalate (BBP)</td>
+<td class="p-4 text-on-surface-variant border-r border-outline-variant">85-68-7</td>
+<td class="p-4"><span class="bg-surface-container-high px-2 py-1 rounded text-label-md">0.1% (1000 ppm)</span></td>
+</tr>
+<tr class="border-b border-outline-variant hover:bg-surface-container-low transition-colors">
+<td class="p-4 font-bold border-r border-outline-variant">Dibutyl Phthalate (DBP)</td>
+<td class="p-4 text-on-surface-variant border-r border-outline-variant">84-74-2</td>
+<td class="p-4"><span class="bg-surface-container-high px-2 py-1 rounded text-label-md">0.1% (1000 ppm)</span></td>
+</tr>
+<tr class="border-b border-outline-variant bg-surface/30 hover:bg-surface-container-low transition-colors">
+<td class="p-4 font-bold border-r border-outline-variant">Diisobutyl Phthalate (DIBP)</td>
+<td class="p-4 text-on-surface-variant border-r border-outline-variant">84-69-5</td>
+<td class="p-4"><span class="bg-surface-container-high px-2 py-1 rounded text-label-md">0.1% (1000 ppm)</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+<!-- Product Scope - Bento Grid Layout -->
+<section class="py-24 bg-surface-container-low">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<h2 class="font-headline-lg text-headline-lg text-center mb-16">Scoping &amp; Applicability</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Categories 1-11 -->
+<div class="md:col-span-2 bg-white border border-outline-variant p-8 rounded-lg shadow-sm">
+<div class="flex items-center gap-4 mb-6">
+<span class="material-symbols-outlined text-secondary" style="font-size: 32px;">category</span>
+<h3 class="font-headline-sm text-headline-sm">In-Scope Categories (1-11)</h3>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-body-sm">
+<div class="flex gap-3">
+<span class="font-bold text-primary">01</span>
+<span>Large household appliances</span>
+</div>
+<div class="flex gap-3">
+<span class="font-bold text-primary">02</span>
+<span>Small household appliances</span>
+</div>
+<div class="flex gap-3">
+<span class="font-bold text-primary">03</span>
+<span>IT &amp; Telecommunications equipment</span>
+</div>
+<div class="flex gap-3">
+<span class="font-bold text-primary">04</span>
+<span>Consumer equipment</span>
+</div>
+<div class="flex gap-3">
+<span class="font-bold text-primary">05</span>
+<span>Lighting equipment</span>
+</div>
+<div class="flex gap-3">
+<span class="font-bold text-primary">06</span>
+<span>Electrical &amp; Electronic tools</span>
+</div>
+<div class="flex gap-3">
+<span class="font-bold text-primary">07</span>
+<span>Toys, leisure &amp; sports equipment</span>
+</div>
+<div class="flex gap-3">
+<span class="font-bold text-primary">08</span>
+<span>Medical devices</span>
+</div>
+<div class="flex gap-3">
+<span class="font-bold text-primary">09</span>
+<span>Monitoring &amp; Control instruments</span>
+</div>
+<div class="flex gap-3">
+<span class="font-bold text-primary">10</span>
+<span>Automatic dispensers</span>
+</div>
+<div class="flex gap-3 sm:col-span-2 bg-secondary/5 p-3 rounded border border-secondary/20">
+<span class="font-bold text-secondary">11</span>
+<span class="italic">Other EEE not covered by any of the categories above (The 'Catch-All' category)</span>
+</div>
+</div>
+</div>
+<!-- Out of Scope -->
+<div class="bg-primary-container text-on-primary p-8 rounded-lg flex flex-col h-full">
+<div class="mb-6">
+<span class="material-symbols-outlined text-white" style="font-size: 32px;">cancel</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm mb-6">Exempted / Out-of-Scope</h3>
+<ul class="space-y-4 text-on-primary-container text-body-sm">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-[18px] text-error">close</span>
+                                Military &amp; National Defense equipment
+                            </li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-[18px] text-error">close</span>
+                                Space exploration equipment
+                            </li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-[18px] text-error">close</span>
+                                Large-scale stationary industrial tools (LSSIT)
+                            </li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-[18px] text-error">close</span>
+                                Large-scale fixed installations (LSFI)
+                            </li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-[18px] text-error">close</span>
+                                Transport (excluding 2-wheeled electric vehicles)
+                            </li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- Exemption Management -->
+<section class="py-24 bg-white">
+<div class="max-w-container-max mx-auto px-margin-desktop grid lg:grid-cols-2 gap-16 items-center">
+<div class="order-2 lg:order-1">
+<img alt="Server room or data center" class="rounded-xl border border-outline-variant shadow-lg object-cover h-[500px] w-full" data-alt="A macro shot of a complex array of electronic server components and high-end wiring inside a modern data center. The lighting uses soft industrial blues and emerald green indicators. The focus is sharp on the technical textures of the hardware, symbolizing the complex electromechanical nature of RoHS exemptions and the precision of technical justifications." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAV9E36kioRU-IAD8824myff7-DHj4jwJwxx3iMLFVNDy9buAJb8AElC0lcg08hpflb-sYsV5f1tWU27A2Zvl3wRKF3CpOksJhUtbEcbbIkzff3Q8ibU3qnwbUugmGG8dEiT5GaBv_3JaHpuxAKlOIxiiCI5LnJlLDZ87-z2r_NaBAq2O23k5AS9SRmI7POPg2FumUFxv4eOVM7nlCrXZ0yt_ZZPF2U5lhlcM4InIBn8zPE19bzk_q7Lfuu3I6F5NbkP5S2gBkKwtw">
+</div>
+<div class="space-y-8 order-1 lg:order-2">
+<div class="inline-block px-3 py-1 bg-tertiary-fixed text-on-tertiary-fixed rounded font-label-md text-label-md">Annex III &amp; IV Management</div>
+<h2 class="font-headline-lg text-headline-lg">Active Exemption Management</h2>
+<p class="text-body-lg text-on-surface-variant leading-relaxed">
+                        Navigating RoHS exemptions (Annex III for general EEE and Annex IV for medical/monitoring devices) is a critical compliance risk. Most exemptions have expiration dates that require renewal or technical transition.
+                    </p>
+<div class="space-y-6">
+<div class="flex gap-4 p-4 border-l-4 border-secondary bg-surface-container-lowest">
+<span class="material-symbols-outlined text-secondary">history</span>
+<div>
+<h4 class="font-bold text-primary">Timeline Surveillance</h4>
+<p class="text-body-sm text-on-surface-variant">We monitor ECHA and EU Commission announcements to track exemption sunset dates for lead in glass, high-temperature solders, and copper alloys.</p>
+</div>
+</div>
+<div class="flex gap-4 p-4 border-l-4 border-secondary bg-surface-container-lowest">
+<span class="material-symbols-outlined text-secondary">description</span>
+<div>
+<h4 class="font-bold text-primary">Technical Justification</h4>
+<p class="text-body-sm text-on-surface-variant">Authoring scientific dossiers to justify the continued use of restricted substances when technical alternatives are not yet feasible.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Technical File Compilation (EN IEC 63000) -->
+<section class="py-24 bg-primary-container text-white overflow-hidden relative">
+<div class="absolute top-0 right-0 w-1/3 h-full bg-secondary/10 skew-x-12 transform translate-x-1/2"></div>
+<div class="max-w-container-max mx-auto px-margin-desktop relative z-10">
+<div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-8">
+<div class="max-w-2xl">
+<h2 class="font-headline-lg text-headline-lg mb-4 text-secondary-fixed">Technical File Compilation</h2>
+<p class="text-body-lg text-on-primary-container">
+                            Per the directive, manufacturers MUST draw up a Technical Dossier. Our consultants ensure your documentation meets the rigorous standards of **EN IEC 63000:2018**.
+                        </p>
+</div>
+<div class="flex items-center gap-2 bg-white/10 px-4 py-2 rounded-full border border-white/20">
+<span class="material-symbols-outlined text-secondary-fixed">description</span>
+<span class="text-label-md font-label-md">ISO 9001 Compliant Process</span>
+</div>
+</div>
+<div class="grid md:grid-cols-3 gap-8">
+<!-- Step 1 -->
+<div class="p-8 border border-white/10 bg-white/5 rounded-lg hover:bg-white/10 transition-all">
+<div class="text-secondary-fixed font-bold text-[32px] mb-4">01</div>
+<h3 class="font-headline-sm text-headline-sm mb-3">BOM Scrubbing</h3>
+<p class="text-body-sm text-on-primary-container">Automated and manual analysis of Bill of Materials to identify high-risk components and non-responsive suppliers.</p>
+</div>
+<!-- Step 2 -->
+<div class="p-8 border border-white/10 bg-white/5 rounded-lg hover:bg-white/10 transition-all">
+<div class="text-secondary-fixed font-bold text-[32px] mb-4">02</div>
+<h3 class="font-headline-sm text-headline-sm mb-3">Supplier Evidence</h3>
+<p class="text-body-sm text-on-primary-container">Collection of IPC-1752A declarations, Full Material Disclosures (FMD), and Laboratory Test Reports (IEC 62321).</p>
+</div>
+<!-- Step 3 -->
+<div class="p-8 border border-white/10 bg-white/5 rounded-lg hover:bg-white/10 transition-all">
+<div class="text-secondary-fixed font-bold text-[32px] mb-4">03</div>
+<h3 class="font-headline-sm text-headline-sm mb-3">Declaration of Conformity</h3>
+<p class="text-body-sm text-on-primary-container">Final authoring of the EU Declaration of Conformity (DoC) and assembly of the technical file for 10-year retention.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Final CTA Section -->
+<section class="py-24 bg-surface border-t border-outline-variant">
+<div class="max-w-container-max mx-auto px-margin-desktop text-center">
+<div class="max-w-3xl mx-auto space-y-8">
+<div class="inline-flex items-center justify-center w-20 h-20 bg-secondary rounded-full mb-4">
+<span class="material-symbols-outlined text-white text-[40px]">handshake</span>
+</div>
+<h2 class="font-display text-headline-lg text-primary">Ready to Secure Your Market Access?</h2>
+<p class="text-body-lg text-on-surface-variant">
+                        Our RoHS consultants are ready to audit your existing technical files or build a compliance program from the ground up.
+                    </p>
+<div class="pt-6">
+<button class="bg-primary text-on-primary px-12 py-5 rounded font-headline-sm text-headline-sm hover:shadow-xl hover:-translate-y-1 transition-all">
+                            Consult with an Expert
+                        </button>
+<p class="mt-6 text-label-md text-on-surface-variant">Average response time: &lt; 4 business hours</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-primary-container dark:bg-black border-t border-primary dark:border-outline py-12 px-margin-desktop">
+<div class="max-w-container-max mx-auto flex flex-col md:flex-row justify-between gap-12">
+<div class="space-y-6">
+<span class="text-headline-sm font-headline-sm font-bold text-on-primary-fixed dark:text-on-primary">Complixa</span>
+<p class="text-body-sm text-on-primary-fixed-variant max-w-xs">
+                    Leading regulatory consultancy specializing in global environmental compliance and technical documentation for the manufacturing sector.
+                </p>
+</div>
+<div class="grid grid-cols-2 sm:grid-cols-3 gap-8">
+<div class="flex flex-col gap-4">
+<h4 class="text-label-md font-label-md text-secondary-fixed uppercase tracking-widest">Compliance</h4>
+<a class="text-on-primary-fixed-variant dark:text-surface-variant text-body-sm hover:text-secondary-container transition-colors" href="#">RoHS / WEEE</a>
+<a class="text-on-primary-fixed-variant dark:text-surface-variant text-body-sm hover:text-secondary-container transition-colors" href="#">REACH SVHC</a>
+<a class="text-on-primary-fixed-variant dark:text-surface-variant text-body-sm hover:text-secondary-container transition-colors" href="#">TSCA Title VI</a>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="text-label-md font-label-md text-secondary-fixed uppercase tracking-widest">Resources</h4>
+<a class="text-on-primary-fixed-variant dark:text-surface-variant text-body-sm hover:text-secondary-container transition-colors" href="#">Webinars</a>
+<a class="text-on-primary-fixed-variant dark:text-surface-variant text-body-sm hover:text-secondary-container transition-colors" href="#">White Papers</a>
+<a class="text-on-primary-fixed-variant dark:text-surface-variant text-body-sm hover:text-secondary-container transition-colors" href="#">Case Studies</a>
+</div>
+<div class="flex flex-col gap-4 col-span-2 sm:col-span-1">
+<h4 class="text-label-md font-label-md text-secondary-fixed uppercase tracking-widest">Legal</h4>
+<a class="text-on-primary-fixed-variant dark:text-surface-variant text-body-sm hover:text-secondary-container transition-colors" href="#">Privacy Policy</a>
+<a class="text-on-primary-fixed-variant dark:text-surface-variant text-body-sm hover:text-secondary-container transition-colors" href="#">Terms of Service</a>
+</div>
+</div>
+</div>
+<div class="max-w-container-max mx-auto mt-16 pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4 text-body-sm text-on-primary-fixed-variant">
+<p>© 2024 Complixa Regulatory Consulting. All rights reserved.</p>
+<div class="flex gap-6">
+<span class="material-symbols-outlined cursor-pointer hover:text-white transition-colors">language</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-white transition-colors">public</span>
+</div>
+</div>
+</footer>
+<script>
+        // Simple scroll behavior for top nav
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 20) {
+                nav.classList.add('shadow-md');
+                nav.style.paddingTop = '0.75rem';
+                nav.style.paddingBottom = '0.75rem';
+            } else {
+                nav.classList.remove('shadow-md');
+                nav.style.paddingTop = '1rem';
+                nav.style.paddingBottom = '1rem';
+            }
+        });
+    </script>
+</body></html>

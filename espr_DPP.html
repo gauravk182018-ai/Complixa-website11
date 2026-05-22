@@ -1,0 +1,400 @@
+<!DOCTYPE html><html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>ESPR &amp; Digital Product Passport Strategy | Complixa</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-fixed-dim": "#b8c7e5",
+                    "on-error": "#ffffff",
+                    "on-primary-fixed-variant": "#394760",
+                    "tertiary-fixed-dim": "#abc8f5",
+                    "background": "#f8f9ff",
+                    "surface-dim": "#cbdbf5",
+                    "on-background": "#0b1c30",
+                    "surface-variant": "#d3e4fe",
+                    "primary-fixed": "#d6e3ff",
+                    "on-tertiary-fixed": "#001c39",
+                    "on-error-container": "#93000a",
+                    "inverse-on-surface": "#eaf1ff",
+                    "error": "#ba1a1a",
+                    "inverse-surface": "#213145",
+                    "tertiary": "#000000",
+                    "on-surface": "#0b1c30",
+                    "outline": "#75777e",
+                    "surface-container": "#e5eeff",
+                    "secondary": "#006d37",
+                    "on-secondary-fixed-variant": "#005228",
+                    "inverse-primary": "#b8c7e5",
+                    "surface-container-low": "#eff4ff",
+                    "surface": "#f8f9ff",
+                    "primary": "#000000",
+                    "on-tertiary": "#ffffff",
+                    "on-primary-container": "#7684a0",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary-fixed-dim": "#4ae183",
+                    "tertiary-container": "#001c39",
+                    "on-secondary": "#ffffff",
+                    "outline-variant": "#c5c6ce",
+                    "on-tertiary-container": "#6885af",
+                    "on-secondary-fixed": "#00210c",
+                    "secondary-fixed": "#6bfe9c",
+                    "on-secondary-container": "#00743a",
+                    "secondary-container": "#6bfe9c",
+                    "tertiary-fixed": "#d3e3ff",
+                    "error-container": "#ffdad6",
+                    "on-primary": "#ffffff",
+                    "on-surface-variant": "#44474d",
+                    "on-primary-fixed": "#0c1c33",
+                    "primary-container": "#0c1c33",
+                    "surface-tint": "#505f79",
+                    "surface-container-high": "#dce9ff",
+                    "on-tertiary-fixed-variant": "#2a486e",
+                    "surface-container-highest": "#d3e4fe",
+                    "surface-bright": "#f8f9ff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "unit": "8px",
+                    "margin-desktop": "48px",
+                    "margin-mobile": "16px",
+                    "container-max": "1280px",
+                    "gutter": "24px"
+            },
+            "fontFamily": {
+                    "headline-lg-mobile": ["Inter"],
+                    "label-md": ["Inter"],
+                    "headline-lg": ["Inter"],
+                    "display": ["Inter"],
+                    "headline-sm": ["Inter"],
+                    "headline-md": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "body-sm": ["Inter"],
+                    "body-md": ["Inter"]
+            },
+            "fontSize": {
+                    "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "600"}],
+                    "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "display": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .compliance-border {
+            border: 1px solid #E2E8F0;
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #0c1c33 0%, #000000 100%);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md">
+<!-- TopNavBar -->
+<nav class="sticky top-0 z-50 flex justify-between items-center w-full px-margin-desktop max-w-container-max mx-auto bg-surface-container-lowest dark:bg-primary-container border-b border-outline-variant dark:border-outline h-20">
+<div class="text-headline-md font-headline-md font-bold text-primary dark:text-primary-fixed">Complixa</div>
+<div class="hidden md:flex items-center gap-gutter">
+<a class="text-on-surface-variant dark:text-surface-variant font-label-md text-label-md hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Services</a>
+<a class="text-on-surface-variant dark:text-surface-variant font-label-md text-label-md hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Training</a>
+<a class="text-on-surface-variant dark:text-surface-variant font-label-md text-label-md hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Insights</a>
+<a class="text-primary dark:text-primary-fixed border-b-2 border-secondary font-bold pb-1 text-label-md" href="#">Compliance Check</a>
+<a class="text-on-surface-variant dark:text-surface-variant font-label-md text-label-md hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">About</a>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2 rounded font-label-md text-label-md hover:opacity-80 transition-opacity">Get Advisory</button>
+</nav>
+<!-- Hero Section -->
+<header class="hero-gradient text-on-primary py-24 px-margin-desktop relative overflow-hidden">
+<div class="max-w-container-max mx-auto grid md:grid-cols-2 gap-12 items-center relative z-10">
+<div>
+<span class="inline-block py-1 px-3 bg-secondary-container text-on-secondary-container rounded font-label-md text-label-md mb-6 uppercase tracking-wider">Strategic Advisory</span>
+<h1 class="font-display text-display mb-6">ESPR &amp; Digital Product Passport Strategy</h1>
+<p class="font-body-lg text-body-lg text-primary-fixed-dim mb-10 max-w-xl">
+                    Navigating the transition to a circular economy. Complixa provides the strategic architectural guidance manufacturers need to meet the EU's Ecodesign for Sustainable Products Regulation.
+                </p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-secondary text-on-secondary px-8 py-4 rounded font-headline-sm text-headline-sm hover:opacity-90 transition-all flex items-center gap-2">
+                        Request an ESPR Readiness Audit
+                    </button>
+<button class="border border-outline-variant text-on-primary px-8 py-4 rounded font-headline-sm text-headline-sm hover:bg-white/10 transition-all">
+                        Consult with a Strategist
+                    </button>
+</div>
+</div>
+<div class="relative hidden md:block">
+<div class="absolute inset-0 bg-secondary/20 blur-[120px] rounded-full"></div>
+<img alt="Strategic industrial digital twin" class="rounded-xl compliance-border shadow-2xl relative z-10" data-alt="A sophisticated digital representation of a manufacturing supply chain shown on a high-end transparent glass interface. The visual style is professional and corporate with deep navy backgrounds and vibrant emerald green data lines. A holographic 3D product model is surrounded by glowing data points and compliance symbols. The atmosphere is precise, technological, and authoritative, emphasizing security and institutional data clarity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBbyhfbEXG5qFXM_I6jkDyvbb8dV3GeqmE6nCtlgXFc0tyCSmojHP1N6h5T1kSb0hkrHdKb9RdZPtNnnPKHOI-Cc8d_Q3GkZmNNwWlffkmUT-WrZLGauRIWT38nZQ6Y3WWlel5suX2kaic96k7H2CJxgFgR4uUQRtFIxwFqHKGIyPgjll7TrAhygsxGUXU4irKqPLhU8SZkReNzhvQCcI-US85Oz-AOmwl-kfZqsFUOJGNJvkcKgwQutZ57S7w2UDa58MY_wkA3nyQ">
+</div>
+</div>
+</header>
+<!-- Regulation Overview -->
+<section class="py-24 px-margin-desktop bg-surface-container-low">
+<div class="max-w-container-max mx-auto">
+<div class="flex flex-col md:flex-row gap-gutter">
+<div class="md:w-1/3">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4">The Evolution of Ecodesign</h2>
+<p class="text-on-surface-variant font-body-md">The ESPR is the cornerstone of the EU’s strategy for more environmentally sustainable and circular products.</p>
+</div>
+<div class="md:w-2/3 grid md:grid-cols-2 gap-gutter">
+<div class="bg-surface-container-lowest p-8 compliance-border rounded-lg">
+<span class="material-symbols-outlined text-secondary text-4xl mb-4">account_balance</span>
+<h3 class="font-headline-sm text-headline-sm mb-3">Regulatory Framework</h3>
+<p class="text-on-surface-variant font-body-sm">ESPR replaces the 2009 directive, expanding the scope beyond energy-related products to almost all physical goods placed on the EU market.</p>
+</div>
+<div class="bg-surface-container-lowest p-8 compliance-border rounded-lg">
+<span class="material-symbols-outlined text-secondary text-4xl mb-4">qr_code_2</span>
+<h3 class="font-headline-sm text-headline-sm mb-3">The DPP Mandate</h3>
+<p class="text-on-surface-variant font-body-sm">Introduction of the Digital Product Passport (DPP), a digital identity providing consumers and businesses with data on product sustainability and circularity.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Regulatory Timeline -->
+<section class="py-24 px-margin-desktop">
+<div class="max-w-container-max mx-auto">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg mb-4">Regulatory Roadmap: 2024 – 2030</h2>
+<p class="text-on-surface-variant max-w-2xl mx-auto">Preparing for phased implementation through Delegated Acts and sector-specific requirements.</p>
+</div>
+<div class="relative py-10">
+<div class="absolute top-1/2 left-0 w-full h-0.5 bg-outline-variant -translate-y-1/2 hidden md:block"></div>
+<div class="grid md:grid-cols-4 gap-8">
+<!-- 2024 -->
+<div class="relative bg-surface p-6 compliance-border rounded-lg z-10">
+<div class="bg-primary text-on-primary w-12 h-12 rounded-full flex items-center justify-center font-bold mb-4 mx-auto md:absolute md:-top-6 md:left-1/2 md:-translate-x-1/2">24</div>
+<h4 class="font-headline-sm text-headline-sm mb-2 text-center pt-2">Entry into Force</h4>
+<p class="text-on-surface-variant text-center text-body-sm">Finalization of ESPR framework and initial identification of priority product groups.</p>
+</div>
+<!-- 2025 -->
+<div class="relative bg-surface p-6 compliance-border rounded-lg z-10">
+<div class="bg-primary text-on-primary w-12 h-12 rounded-full flex items-center justify-center font-bold mb-4 mx-auto md:absolute md:-top-6 md:left-1/2 md:-translate-x-1/2">25</div>
+<h4 class="font-headline-sm text-headline-sm mb-2 text-center pt-2">First Delegated Acts</h4>
+<p class="text-on-surface-variant text-center text-body-sm">Specific requirements for high-impact sectors like Textiles and Electronics are established.</p>
+</div>
+<!-- 2027 -->
+<div class="relative bg-surface p-6 compliance-border rounded-lg z-10 border-secondary border-2">
+<div class="bg-secondary text-on-secondary w-12 h-12 rounded-full flex items-center justify-center font-bold mb-4 mx-auto md:absolute md:-top-6 md:left-1/2 md:-translate-x-1/2">27</div>
+<h4 class="font-headline-sm text-headline-sm mb-2 text-center pt-2">DPP Deployment</h4>
+<p class="text-on-surface-variant text-center text-body-sm">Mandatory Digital Product Passports become live for the first wave of regulated products.</p>
+</div>
+<!-- 2030 -->
+<div class="relative bg-surface p-6 compliance-border rounded-lg z-10">
+<div class="bg-primary text-on-primary w-12 h-12 rounded-full flex items-center justify-center font-bold mb-4 mx-auto md:absolute md:-top-6 md:left-1/2 md:-translate-x-1/2">30</div>
+<h4 class="font-headline-sm text-headline-sm mb-2 text-center pt-2">Universal Coverage</h4>
+<p class="text-on-surface-variant text-center text-body-sm">Most non-food product categories must comply with full ESPR and DPP circularity standards.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Products in Scope - Bento Grid -->
+<section class="py-24 px-margin-desktop bg-primary-container text-on-primary">
+<div class="max-w-container-max mx-auto">
+<h2 class="font-headline-lg text-headline-lg mb-12">Priority Sectors in Scope</h2>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:auto-rows-[150px]">
+<div class="bg-white/5 compliance-border rounded-lg p-6 flex flex-col justify-end md:row-span-2 hover:bg-white/10 transition-all cursor-default group">
+<span class="material-symbols-outlined text-secondary-fixed text-3xl mb-4 group-hover:scale-110 transition-transform">checkroom</span>
+<h4 class="font-headline-sm text-headline-sm">Textiles</h4>
+</div>
+<div class="bg-white/5 compliance-border rounded-lg p-6 flex flex-col justify-end hover:bg-white/10 transition-all cursor-default group">
+<span class="material-symbols-outlined text-secondary-fixed text-3xl mb-4 group-hover:scale-110 transition-transform">chair</span>
+<h4 class="font-headline-sm text-headline-sm">Furniture</h4>
+</div>
+<div class="bg-white/5 compliance-border rounded-lg p-6 flex flex-col justify-end md:row-span-2 hover:bg-white/10 transition-all cursor-default group">
+<span class="material-symbols-outlined text-secondary-fixed text-3xl mb-4 group-hover:scale-110 transition-transform">precision_manufacturing</span>
+<h4 class="font-headline-sm text-headline-sm">Iron &amp; Steel</h4>
+</div>
+<div class="bg-white/5 compliance-border rounded-lg p-6 flex flex-col justify-end hover:bg-white/10 transition-all cursor-default group">
+<span class="material-symbols-outlined text-secondary-fixed text-3xl mb-4 group-hover:scale-110 transition-transform">tire_repair</span>
+<h4 class="font-headline-sm text-headline-sm">Tires</h4>
+</div>
+<div class="bg-white/5 compliance-border rounded-lg p-6 flex flex-col justify-end hover:bg-white/10 transition-all cursor-default group">
+<span class="material-symbols-outlined text-secondary-fixed text-3xl mb-4 group-hover:scale-110 transition-transform">factory</span>
+<h4 class="font-headline-sm text-headline-sm">Aluminum</h4>
+</div>
+<div class="bg-white/5 compliance-border rounded-lg p-6 flex flex-col justify-end md:row-span-2 hover:bg-white/10 transition-all cursor-default group">
+<span class="material-symbols-outlined text-secondary-fixed text-3xl mb-4 group-hover:scale-110 transition-transform">soap</span>
+<h4 class="font-headline-sm text-headline-sm">Detergents</h4>
+</div>
+<div class="bg-white/5 compliance-border rounded-lg p-6 flex flex-col justify-end hover:bg-white/10 transition-all cursor-default group">
+<span class="material-symbols-outlined text-secondary-fixed text-3xl mb-4 group-hover:scale-110 transition-transform">format_paint</span>
+<h4 class="font-headline-sm text-headline-sm">Paints</h4>
+</div>
+<div class="bg-white/5 compliance-border rounded-lg p-6 flex flex-col justify-end hover:bg-white/10 transition-all cursor-default group">
+<span class="material-symbols-outlined text-secondary-fixed text-3xl mb-4 group-hover:scale-110 transition-transform">oil_barrel</span>
+<h4 class="font-headline-sm text-headline-sm">Lubricants</h4>
+</div>
+</div>
+</div>
+</section>
+<!-- DPP & CIRPASS Section -->
+<section class="py-24 px-margin-desktop overflow-hidden">
+<div class="max-w-container-max mx-auto grid md:grid-cols-2 gap-20 items-center">
+<div class="relative">
+<div class="aspect-square bg-surface-container rounded-full absolute -top-10 -left-10 w-full opacity-50"></div>
+<img alt="Data transparency visualization" class="rounded-xl compliance-border shadow-lg relative z-10" data-alt="A macro photograph of a server farm illuminated by cool blue and emerald green LED lights, representing data transparency and digital storage. Overlayed are clean, minimalist technical schematics of a product lifecycle. The visual style is crisp, professional, and corporate, emphasizing data integrity and high-level architectural planning for regulatory compliance in a modern manufacturing context." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBgZKwtF4Aq2yVOzWnXpJ6ZdXp5I5GxGuq7-w2TuzAK_inxqsOX5uo8lQ0lMqroiEDC3NXKsySlKCX5IWDg3efSjH_EqyuPIhON8S9y39ZavboaR1jrCYE4x3lA73mMKnJZ8OMTqjDbMS35YEwW63esqANEY3H_W4U3tUuiHdADao-cmD_2Bz-NzdpAVYkLb8DVFr3Q_6m4572W9CQQ8VQpjZqGOvTFcKjyCfIhxv_2YJTt2Y5-TO9djUcfN9t_XIySgNY2oVNVhmU">
+</div>
+<div>
+<h2 class="font-headline-lg text-headline-lg mb-6">Standardizing Transparency: CIRPASS &amp; DPP</h2>
+<p class="font-body-md text-on-surface-variant mb-8">
+                    The Digital Product Passport (DPP) is not just a QR code—it is a data architecture challenge. Complixa aligns your strategy with the **CIRPASS initiative**, ensuring your data standards are harmonized with EU requirements for interoperability and security.
+                </p>
+<div class="space-y-6">
+<div class="flex gap-4">
+<div class="mt-1 bg-secondary/10 p-2 rounded">
+<span class="material-symbols-outlined text-secondary">database</span>
+</div>
+<div>
+<h5 class="font-headline-sm text-headline-sm mb-1">Data Harmonization</h5>
+<p class="text-body-sm text-on-surface-variant">Standardizing product identifiers and circularity data across complex global supply chains.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="mt-1 bg-secondary/10 p-2 rounded">
+<span class="material-symbols-outlined text-secondary">verified_user</span>
+</div>
+<div>
+<h5 class="font-headline-sm text-headline-sm mb-1">CIRPASS Alignment</h5>
+<p class="text-body-sm text-on-surface-variant">Leveraging the cross-sectoral pilot standards to future-proof your product data against evolving regulations.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Our Services: Digital Product Assessment -->
+<section class="py-24 px-margin-desktop bg-surface-container-highest">
+<div class="max-w-container-max mx-auto text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg mb-4">Our Service: Digital Product Assessment</h2>
+<p class="text-on-surface-variant max-w-2xl mx-auto">We audit, identify, and architect. Move from compliance risk to digital leadership with our three-stage assessment.</p>
+</div>
+<div class="max-w-container-max mx-auto grid md:grid-cols-3 gap-8">
+<div class="bg-surface-container-lowest p-10 compliance-border rounded-lg relative overflow-hidden group">
+<div class="absolute top-0 right-0 w-24 h-24 bg-secondary/5 -mr-12 -mt-12 rounded-full transition-transform group-hover:scale-150"></div>
+<div class="font-display text-4xl text-outline-variant mb-6">01</div>
+<h4 class="font-headline-md text-headline-md mb-4">System Audit</h4>
+<p class="text-on-surface-variant mb-6">We map your current data ecosystem, assessing PLM, ERP, and supply chain management systems for ESPR readiness.</p>
+<ul class="space-y-3">
+<li class="flex items-center gap-2 text-body-sm"><span class="material-symbols-outlined text-secondary text-sm" style="font-variation-settings: 'FILL' 1;">check_circle</span> PLM Gap Analysis</li>
+<li class="flex items-center gap-2 text-body-sm"><span class="material-symbols-outlined text-secondary text-sm" style="font-variation-settings: 'FILL' 1;">check_circle</span> Infrastructure Review</li>
+</ul>
+</div>
+<div class="bg-surface-container-lowest p-10 compliance-border rounded-lg relative overflow-hidden group">
+<div class="absolute top-0 right-0 w-24 h-24 bg-secondary/5 -mr-12 -mt-12 rounded-full transition-transform group-hover:scale-150"></div>
+<div class="font-display text-4xl text-outline-variant mb-6">02</div>
+<h4 class="font-headline-md text-headline-md mb-4">Data Gap Identification</h4>
+<p class="text-on-surface-variant mb-6">Detailed assessment of BOM, chemical composition, and supply chain transparency to identify missing mandatory DPP data.</p>
+<ul class="space-y-3">
+<li class="flex items-center gap-2 text-body-sm"><span class="material-symbols-outlined text-secondary text-sm" style="font-variation-settings: 'FILL' 1;">check_circle</span> BOM Traceability</li>
+<li class="flex items-center gap-2 text-body-sm"><span class="material-symbols-outlined text-secondary text-sm" style="font-variation-settings: 'FILL' 1;">check_circle</span> Life Cycle (LCA) Validation</li>
+</ul>
+</div>
+<div class="bg-surface-container-lowest p-10 compliance-border rounded-lg relative overflow-hidden group">
+<div class="absolute top-0 right-0 w-24 h-24 bg-secondary/5 -mr-12 -mt-12 rounded-full transition-transform group-hover:scale-150"></div>
+<div class="font-display text-4xl text-outline-variant mb-6">03</div>
+<h4 class="font-headline-md text-headline-md mb-4">Strategic Architecture</h4>
+<p class="text-on-surface-variant mb-6">We design the future-state data model and integration strategy required for seamless, automated DPP compliance.</p>
+<ul class="space-y-3">
+<li class="flex items-center gap-2 text-body-sm"><span class="material-symbols-outlined text-secondary text-sm" style="font-variation-settings: 'FILL' 1;">check_circle</span> Data Roadmap</li>
+<li class="flex items-center gap-2 text-body-sm"><span class="material-symbols-outlined text-secondary text-sm" style="font-variation-settings: 'FILL' 1;">check_circle</span> Compliance Blueprints</li>
+</ul>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-24 px-margin-desktop bg-primary text-on-primary">
+<div class="max-w-container-max mx-auto text-center">
+<div class="mb-10 flex justify-center">
+<span class="material-symbols-outlined text-secondary-fixed text-6xl">verified</span>
+</div>
+<h2 class="font-display text-display mb-8">Secure Your Market Access</h2>
+<p class="font-body-lg text-body-lg text-primary-fixed-dim max-w-2xl mx-auto mb-12">
+                The window for strategic preparation is narrowing. Consult with Complixa's regulatory experts to begin your ESPR readiness journey.
+            </p>
+<div class="flex flex-col md:flex-row gap-6 justify-center">
+<button class="bg-secondary text-on-secondary px-10 py-5 rounded-lg font-headline-md text-headline-md hover:scale-105 transition-transform flex items-center justify-center gap-3">
+                    Request an ESPR Readiness Audit
+                    <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+<button class="border border-outline-variant text-on-primary px-10 py-5 rounded-lg font-headline-md text-headline-md hover:bg-white/5 transition-all">
+                    Consult with a DPP Strategist
+                </button>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-primary-container dark:bg-black text-on-primary-fixed dark:text-on-primary border-t border-primary dark:border-outline py-12 px-margin-desktop">
+<div class="max-w-container-max mx-auto flex flex-col md:flex-row justify-between gap-10">
+<div>
+<div class="text-headline-sm font-headline-sm font-bold text-on-primary-fixed dark:text-on-primary mb-4">Complixa</div>
+<p class="text-on-primary-fixed-variant dark:text-surface-variant font-body-sm max-w-sm">
+                    Strategic regulatory consulting for manufacturers and importers. Precision, security, and institutional authority in a circular economy.
+                </p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-8">
+<div>
+<h6 class="font-label-md text-label-md uppercase mb-4 opacity-60">Legal</h6>
+<ul class="space-y-2">
+<li><a class="text-on-primary-fixed-variant dark:text-surface-variant hover:text-secondary-fixed transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="text-on-primary-fixed-variant dark:text-surface-variant hover:text-secondary-fixed transition-colors" href="#">Terms of Service</a></li>
+<li><a class="text-on-primary-fixed-variant dark:text-surface-variant hover:text-secondary-fixed transition-colors" href="#">Cookie Policy</a></li>
+</ul>
+</div>
+<div>
+<h6 class="font-label-md text-label-md uppercase mb-4 opacity-60">Expertise</h6>
+<ul class="space-y-2">
+<li><a class="text-on-primary-fixed-variant dark:text-surface-variant hover:text-secondary-fixed transition-colors" href="#">Trade Compliance</a></li>
+<li><a class="text-on-primary-fixed-variant dark:text-surface-variant hover:text-secondary-fixed transition-colors" href="#">ESPR Strategy</a></li>
+<li><a class="text-on-primary-fixed-variant dark:text-surface-variant hover:text-secondary-fixed transition-colors" href="#">DPP Architecture</a></li>
+</ul>
+</div>
+<div>
+<h6 class="font-label-md text-label-md uppercase mb-4 opacity-60">Connect</h6>
+<ul class="space-y-2">
+<li><a class="text-on-primary-fixed-variant dark:text-surface-variant hover:text-secondary-fixed transition-colors" href="#">Contact Us</a></li>
+<li><a class="text-on-primary-fixed-variant dark:text-surface-variant hover:text-secondary-fixed transition-colors" href="#">LinkedIn</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="max-w-container-max mx-auto mt-12 pt-8 border-t border-white/10 text-center md:text-left">
+<p class="text-body-sm font-body-sm opacity-50">© 2024 Complixa Regulatory Consulting. All rights reserved.</p>
+</div>
+</footer>
+<script>
+        // Micro-interactions for hovering cards
+        document.querySelectorAll('.compliance-border').forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                card.style.transform = 'translateY(-4px)';
+                card.style.boxShadow = '0 4px 20px rgba(11, 27, 50, 0.08)';
+            });
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = 'translateY(0)';
+                card.style.boxShadow = 'none';
+            });
+        });
+    </script>
+</body></html>

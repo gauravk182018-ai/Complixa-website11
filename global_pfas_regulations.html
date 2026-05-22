@@ -1,0 +1,385 @@
+<!DOCTYPE html><html class="light" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>PFAS Global Regulatory Landscape | Complixa</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .compliance-grid-bg {
+            background-image: radial-gradient(circle at 2px 2px, #e5eeff 1px, transparent 0);
+            background-size: 24px 24px;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(8px);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-secondary-container": "#00743a",
+                      "outline": "#75777e",
+                      "on-tertiary-fixed": "#001c39",
+                      "surface-container": "#e5eeff",
+                      "secondary": "#006d37",
+                      "surface-bright": "#f8f9ff",
+                      "secondary-fixed": "#6bfe9c",
+                      "error": "#ba1a1a",
+                      "on-primary-fixed": "#0c1c33",
+                      "primary-container": "#0c1c33",
+                      "on-secondary-fixed-variant": "#005228",
+                      "on-secondary": "#ffffff",
+                      "on-tertiary-container": "#6885af",
+                      "primary-fixed": "#d6e3ff",
+                      "outline-variant": "#c5c6ce",
+                      "tertiary-container": "#001c39",
+                      "surface": "#f8f9ff",
+                      "primary-fixed-dim": "#b8c7e5",
+                      "on-surface-variant": "#44474d",
+                      "on-surface": "#0b1c30",
+                      "surface-dim": "#cbdbf5",
+                      "inverse-on-surface": "#eaf1ff",
+                      "tertiary-fixed": "#d3e3ff",
+                      "surface-container-highest": "#d3e4fe",
+                      "primary": "#000000",
+                      "surface-tint": "#505f79",
+                      "secondary-container": "#6bfe9c",
+                      "tertiary": "#000000",
+                      "on-error-container": "#93000a",
+                      "secondary-fixed-dim": "#4ae183",
+                      "on-tertiary-fixed-variant": "#2a486e",
+                      "on-primary-container": "#7684a0",
+                      "background": "#f8f9ff",
+                      "surface-container-low": "#eff4ff",
+                      "on-background": "#0b1c30",
+                      "inverse-primary": "#b8c7e5",
+                      "on-tertiary": "#ffffff",
+                      "surface-variant": "#d3e4fe",
+                      "on-primary": "#ffffff",
+                      "inverse-surface": "#213145",
+                      "surface-container-lowest": "#ffffff",
+                      "on-error": "#ffffff",
+                      "error-container": "#ffdad6",
+                      "on-primary-fixed-variant": "#394760",
+                      "tertiary-fixed-dim": "#abc8f5",
+                      "on-secondary-fixed": "#00210c",
+                      "surface-container-high": "#dce9ff"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "unit": "8px",
+                      "container-max": "1280px",
+                      "gutter": "24px",
+                      "margin-mobile": "16px",
+                      "margin-desktop": "48px"
+              },
+              "fontFamily": {
+                      "body-lg": ["Inter"], "body-md": ["Inter"], "display": ["Inter"], "body-sm": ["Inter"],
+                      "headline-sm": ["Inter"], "headline-md": ["Inter"], "headline-lg": ["Inter"],
+                      "label-md": ["Inter"], "headline-lg-mobile": ["Inter"]
+              },
+              "fontSize": {
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "display": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                      "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                      "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                      "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                      "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                      "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "600"}]
+              }
+            },
+          },
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background font-body-md overflow-x-hidden">
+<!-- TopAppBar -->
+<header class="bg-surface-container-lowest border-b border-outline-variant sticky top-0 z-50">
+<div class="flex justify-between items-center w-full px-margin-desktop py-4 max-w-container-max mx-auto">
+<div class="text-headline-md font-headline-md font-black tracking-tight text-primary">Complixa</div>
+<nav class="hidden md:flex items-center gap-gutter">
+<a class="text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors" href="#">Services</a>
+<a class="text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors" href="#">Training</a>
+<a class="text-label-md font-label-md text-primary border-b-2 border-primary pb-1" href="#">Insights</a>
+</nav>
+<button class="bg-primary text-on-primary px-6 py-2.5 rounded text-label-md font-label-md hover:opacity-90 transition-all">
+                Request a Consultation
+            </button>
+</div>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative bg-primary-container text-on-primary py-24 px-margin-desktop overflow-hidden">
+<div class="absolute inset-0 opacity-10 compliance-grid-bg"></div>
+<div class="relative max-w-container-max mx-auto grid md:grid-cols-2 gap-12 items-center">
+<div>
+<span class="inline-block bg-on-secondary-container text-on-secondary px-3 py-1 text-label-md font-label-md rounded-sm mb-6 uppercase tracking-widest">Global Regulatory Alert</span>
+<h1 class="font-display text-display text-white mb-6">Navigating the PFAS "Forever Chemicals" Landscape</h1>
+<p class="font-body-lg text-body-lg text-on-primary-container mb-8 max-w-xl">
+                        As universal restrictions emerge in the EU and reporting mandates tighten across US states, Complixa provides the technical expertise and strategic roadmap required for global compliance.
+                    </p>
+<div class="flex gap-4">
+<button class="bg-secondary-container text-on-secondary-fixed font-label-md text-label-md px-8 py-4 rounded-sm hover:brightness-110 transition-all flex items-center gap-2">
+<span class="material-symbols-outlined">shield_with_heart</span>
+                            Risk Assessment
+                        </button>
+<button class="border border-outline-variant text-white font-label-md text-label-md px-8 py-4 rounded-sm hover:bg-white/5 transition-all">
+                            View PFAS Roadmap
+                        </button>
+</div>
+</div>
+<div class="relative">
+<div class="aspect-square rounded-xl border border-outline-variant/30 overflow-hidden shadow-2xl">
+<img class="w-full h-full object-cover" data-alt="A macro photograph of laboratory glassware containing clear fluids, set against a dark, professional deep navy background. The lighting is precise and sharp, highlighting the scientific nature of chemical analysis. The overall aesthetic is industrial, clean, and clinical, representing the precision of regulatory testing for forever chemicals in a high-tech facility." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCcxBVpPrYsEmlulBEwKcwzC91vSzqxJxaqYAFGU6jIuQ9_Ok8DCorJe3UiTT8RKtCA49iWrsw3utDewgbjdfDnv6Lb3oQhHpDmwlVTTvMKQR74baCwPDL1AeoDE0pPm91afWFOZzBmbAvbcy0w0KfW9pXtFTCLvEjL0jGRXgFgGvBYeMPc85PwJfzgsYuJDyrfdXV61ewFoTFs_IEjUchBbHS41EfTOKS_PYwhAm_t-Vlnf6S7UfDDigrYGw9oDUI4Cxkb1T7vVa0">
+</div>
+<!-- Stats Floating Card -->
+<div class="absolute -bottom-6 -left-6 glass-card border border-outline-variant p-6 rounded shadow-lg max-w-[240px]">
+<div class="flex items-center gap-3 mb-2">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">analytics</span>
+<span class="text-label-md font-label-md text-on-surface-variant uppercase">Substances Monitored</span>
+</div>
+<div class="text-headline-lg font-headline-lg text-primary tracking-tighter">12,000+</div>
+<div class="text-body-sm font-body-sm text-outline mt-1">PFAS variants identified globally</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Global Map Section (Bento Style) -->
+<section class="py-24 px-margin-desktop bg-surface">
+<div class="max-w-container-max mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+<div class="max-w-2xl">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4">A Fractured Global Landscape</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">The regulatory environment for PFAS is shifting from localized bans to universal restrictions. We track state-level, federal, and international mandates in real-time.</p>
+</div>
+<div class="flex gap-2">
+<span class="inline-flex items-center gap-2 px-3 py-1 rounded bg-error-container text-on-error-container text-label-md font-label-md">
+<span class="w-2 h-2 rounded-full bg-error"></span> High Risk
+                        </span>
+<span class="inline-flex items-center gap-2 px-3 py-1 rounded bg-secondary-container text-on-secondary-container text-label-md font-label-md">
+<span class="w-2 h-2 rounded-full bg-secondary"></span> Reporting Mandate
+                        </span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- EU Universal Restriction -->
+<div class="md:col-span-8 bg-surface-container-lowest border border-outline-variant rounded-xl p-8 hover:shadow-md transition-shadow relative overflow-hidden group">
+<div class="absolute top-0 right-0 p-8 opacity-5 group-hover:opacity-10 transition-opacity">
+<span class="material-symbols-outlined text-[120px]">public</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-4 flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary">domain</span>
+                            EU Universal Restriction Proposal
+                        </h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 max-w-xl">
+                            The European Chemicals Agency (ECHA) is evaluating a proposal to restrict up to 10,000 PFAS. This broad-spectrum ban covers manufacturing, placing on the market, and use.
+                        </p>
+<ul class="space-y-4 mb-8">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary mt-1">check_circle</span>
+<div>
+<span class="font-bold text-on-surface">Timeline:</span> Restriction expected to enter force between 2025–2027.
+                                </div>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary mt-1">check_circle</span>
+<div>
+<span class="font-bold text-on-surface">Scope:</span> All PFAS as defined by the OECD (containing at least one fully fluorinated carbon atom).
+                                </div>
+</li>
+</ul>
+<div class="p-4 bg-surface-container rounded border-l-4 border-secondary">
+<p class="text-body-sm font-body-sm italic text-on-surface-variant">"The 'Forever Chemicals' proposal represents the largest restriction on chemical substances in EU history."</p>
+</div>
+</div>
+<!-- US State Level Reporting -->
+<div class="md:col-span-4 grid grid-rows-2 gap-gutter">
+<div class="bg-white border border-outline-variant rounded-xl p-6 shadow-sm hover:border-secondary transition-colors">
+<div class="flex justify-between items-start mb-4">
+<div class="w-10 h-10 bg-surface-container flex items-center justify-center rounded">
+<span class="material-symbols-outlined text-primary">map</span>
+</div>
+<span class="text-label-md font-label-md text-secondary">ACTIVE</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-primary mb-2">Maine (LD 1503)</h4>
+<p class="text-body-sm text-on-surface-variant">Mandatory reporting for any products containing intentionally added PFAS by 2025.</p>
+</div>
+<div class="bg-white border border-outline-variant rounded-xl p-6 shadow-sm hover:border-secondary transition-colors">
+<div class="flex justify-between items-start mb-4">
+<div class="w-10 h-10 bg-surface-container flex items-center justify-center rounded">
+<span class="material-symbols-outlined text-primary">analytics</span>
+</div>
+<span class="text-label-md font-label-md text-secondary">ACTIVE</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-primary mb-2">Minnesota (Amara's Law)</h4>
+<p class="text-body-sm text-on-surface-variant">Phased bans starting 2025, with universal reporting requirements for all PFAS by 2032.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Services / Solutions (The Complixa Advantage) -->
+<section class="py-24 px-margin-desktop bg-primary-container text-white">
+<div class="max-w-container-max mx-auto">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg mb-4">Mitigating the Forever Risk</h2>
+<p class="text-body-lg text-on-primary-container max-w-2xl mx-auto">Complixa integrates regulatory intelligence with laboratory data to protect your supply chain from obsolescence.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<div class="space-y-6">
+<div class="h-1 bg-secondary-fixed w-16"></div>
+<h3 class="font-headline-md text-headline-md">Substitution Analysis</h3>
+<p class="text-body-md text-on-primary-container">Identify safer, non-fluorinated alternatives for technical textiles, electronics, and coatings. We evaluate performance parity and total cost of ownership for drop-in replacements.</p>
+<ul class="text-body-sm space-y-2 text-primary-fixed-dim">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-xs">arrow_forward</span> Chemical Screenings</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-xs">arrow_forward</span> Life-cycle Impact Assessments</li>
+</ul>
+</div>
+<div class="space-y-6">
+<div class="h-1 bg-secondary-fixed w-16"></div>
+<h3 class="font-headline-md text-headline-md">Analytical Testing</h3>
+<p class="text-body-md text-on-primary-container">Strategic coordination with ISO-accredited labs. We manage the testing of Target PFAS, Total Organic Fluorine (TOF), and Combustion Ion Chromatography (CIC).</p>
+<ul class="text-body-sm space-y-2 text-primary-fixed-dim">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-xs">arrow_forward</span> Lab Network Management</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-xs">arrow_forward</span> Technical Report Auditing</li>
+</ul>
+</div>
+<div class="space-y-6">
+<div class="h-1 bg-secondary-fixed w-16"></div>
+<h3 class="font-headline-md text-headline-md">Risk Mitigation</h3>
+<p class="text-body-md text-on-primary-container">Full supply chain forensics to identify hidden PFAS in upstream components. We provide legal-grade documentation and compliance certificates for global markets.</p>
+<ul class="text-body-sm space-y-2 text-primary-fixed-dim">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-xs">arrow_forward</span> Supplier Disclosure Management</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-xs">arrow_forward</span> Global Reporting Strategy</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- Compliance Data Table -->
+<section class="py-24 px-margin-desktop bg-surface-container-low">
+<div class="max-w-container-max mx-auto bg-white border border-outline-variant rounded-xl overflow-hidden shadow-sm">
+<div class="p-8 border-b border-outline-variant bg-surface-container-lowest">
+<h2 class="font-headline-sm text-headline-sm text-primary">PFAS Reporting Thresholds by Region</h2>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left">
+<thead class="bg-surface-container text-on-surface-variant font-label-md text-label-md border-b border-outline-variant">
+<tr>
+<th class="px-8 py-4">Jurisdiction</th>
+<th class="px-8 py-4">Scope</th>
+<th class="px-8 py-4">Threshold</th>
+<th class="px-8 py-4">Action Status</th>
+</tr>
+</thead>
+<tbody class="text-body-sm divide-y divide-outline-variant">
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="px-8 py-6 font-bold text-on-surface">EU REACH</td>
+<td class="px-8 py-6">All Fluorinated Substances</td>
+<td class="px-8 py-6">Varies (10ppb - 1ppm proposed)</td>
+<td class="px-8 py-6">
+<span class="bg-error-container text-on-error-container px-2 py-1 rounded text-[10px] font-bold">HIGH ALERT</span>
+</td>
+</tr>
+<tr class="bg-surface-container-lowest hover:bg-surface-container-low transition-colors">
+<td class="px-8 py-6 font-bold text-on-surface">US TSCA Section 8(a)(7)</td>
+<td class="px-8 py-6">Retrospective Reporting (10 years)</td>
+<td class="px-8 py-6">De minimis (None)</td>
+<td class="px-8 py-6">
+<span class="bg-secondary-container text-on-secondary-container px-2 py-1 rounded text-[10px] font-bold">ACTIVE</span>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="px-8 py-6 font-bold text-on-surface">Japan METI</td>
+<td class="px-8 py-6">PFOA &amp; PFOS specific</td>
+<td class="px-8 py-6">Trace levels</td>
+<td class="px-8 py-6">
+<span class="bg-surface-container text-on-surface-variant px-2 py-1 rounded text-[10px] font-bold">MONITORING</span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-24 px-margin-desktop text-center">
+<div class="max-w-2xl mx-auto border-2 border-secondary p-12 rounded-xl relative">
+<div class="absolute -top-6 left-1/2 -translate-x-1/2 bg-white px-6">
+<span class="material-symbols-outlined text-secondary text-5xl" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-primary mb-6 mt-4">Audit Your PFAS Exposure Today</h2>
+<p class="text-body-md text-on-surface-variant mb-10">
+                    Complixa offers a 48-hour preliminary impact assessment for new clients. Speak with a regulatory toxicologist to map your transition strategy.
+                </p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<button class="bg-primary text-on-primary font-label-md text-label-md px-10 py-5 rounded-sm hover:shadow-lg transition-all">
+                        Schedule Consultation
+                    </button>
+<button class="bg-secondary text-on-secondary font-label-md text-label-md px-10 py-5 rounded-sm hover:shadow-lg transition-all">
+                        Download Tech Brief
+                    </button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container border-t border-outline-variant">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop py-12 max-w-container-max mx-auto">
+<div class="space-y-4">
+<div class="text-headline-sm font-headline-sm font-bold text-primary">Complixa</div>
+<p class="text-body-sm text-on-surface-variant">Providing institutional authority and precision in global trade compliance and chemical safety management.</p>
+</div>
+<div>
+<h5 class="font-label-md text-label-md text-primary mb-4">Regulatory Resources</h5>
+<ul class="space-y-2 text-body-sm text-on-surface-variant">
+<li><a class="hover:text-primary transition-colors underline" href="#">REACH Compliance</a></li>
+<li><a class="hover:text-primary transition-colors underline" href="#">RoHS Training</a></li>
+<li><a class="hover:text-primary transition-colors underline" href="#">TSCA Reporting</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-label-md text-label-md text-primary mb-4">Support</h5>
+<ul class="space-y-2 text-body-sm text-on-surface-variant">
+<li><a class="hover:text-primary transition-colors underline" href="#">Service Status</a></li>
+<li><a class="hover:text-primary transition-colors underline" href="#">Privacy Policy</a></li>
+<li><a class="hover:text-primary transition-colors underline" href="#">Terms of Service</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-label-md text-label-md text-primary mb-4">Global Reach</h5>
+<div class="flex gap-4 mb-4">
+<span class="material-symbols-outlined text-on-surface-variant">language</span>
+<span class="material-symbols-outlined text-on-surface-variant">public</span>
+<span class="material-symbols-outlined text-on-surface-variant">g_translate</span>
+</div>
+<p class="text-label-md font-label-md text-on-surface-variant">© 2024 Complixa Regulatory Compliance. Precision in Global Trade.</p>
+</div>
+</div>
+</footer>
+<script>
+        // Simple parallax effect for hero
+        window.addEventListener('scroll', function() {
+            const scroll = window.pageYOffset;
+            const grid = document.querySelector('.compliance-grid-bg');
+            if (grid) {
+                grid.style.transform = `translateY(${scroll * 0.2}px)`;
+            }
+        });
+    </script>
+</body></html>
